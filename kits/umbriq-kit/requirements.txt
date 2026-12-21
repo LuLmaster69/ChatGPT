@@ -1,0 +1,5 @@
+numpy>=1.24,<3
+Pillow>=10,<14
+soundfile>=0.12
+pyspellchecker>=0.8
+# optional: opencv-python-headless

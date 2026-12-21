@@ -1,0 +1,23 @@
+1
+00:00:00,300 --> 00:00:01,849
+Look at the white crossings.
+
+2
+00:00:01,849 --> 00:00:04,010
+Do you see grey dots?
+
+3
+00:00:04,210 --> 00:00:05,812
+There are none. Stare at one
+
+4
+00:00:05,812 --> 00:00:07,985
+crossing, and its dot vanishes.
+
+5
+00:00:08,035 --> 00:00:09,968
+Your eye boosts edges, so the open
+
+6
+00:00:09,968 --> 00:00:13,135
+crossings look darker than the streets.

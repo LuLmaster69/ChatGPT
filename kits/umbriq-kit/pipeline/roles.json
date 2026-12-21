@@ -1,0 +1,73 @@
+{
+  "lead": "Codex / 6.3 Astra Extra High when available",
+  "gemini": {
+    "label": "Gemini Neon High",
+    "adapter": "UMBRIQ_GEMINI_BRIDGE"
+  },
+  "flow": {
+    "label": "Google Flow",
+    "adapter": "UMBRIQ_FLOW_BRIDGE"
+  },
+  "music": {
+    "label": "Google Music",
+    "adapter": "UMBRIQ_MUSIC_BRIDGE"
+  },
+  "jobs": {
+    "story": [
+      "gemini",
+      "Start from the requested form. Original fiction, fantasy and speculative worlds are welcome. Draft two openings and recommend one. Map desire, rule, choice, consequence and payoff. Give each beat an action, a change of feeling and a visual clue. Test invented events against established world rules. For a retelling distinguish the chosen continuity from original inventions. For film comparisons open with a remembered choice and the real echo in the same beat. Pair each major reversal with a scene, a human cost and a fresh philosophical inference. Close by changing the meaning of the opening. Remove the film strand as a test. If the argument survives, rebuild it."
+    ],
+    "script": [
+      "gemini",
+      "Write speakable lines in the requested language. Shape the scene around a change of intention. Prefix lines at emotional turns with [hope], [loss], [relief], [dry], [danger], [wonder], [tender], [resolve], [urgency] or [doubt], optionally adding a comma and direction. Leave connecting lines natural. Vary sentence length. Keep inventions internally consistent. Use broad accurate language. Let interpretation drive the scene. Cut between worlds on an unresolved decision. Use [confide], [surge], [turn], [reckoning] and [release] with a specific stress word or change of pace. Carry a thought across the cut. Pay off tension before posing another question."
+    ],
+    "language": [
+      "gemini",
+      "Review each supplied line against the original. Return only material errors, natural corrected lines, number or name mismatches, and timings that cannot fit. Respect the requested language and role."
+    ],
+    "shots": [
+      "gemini",
+      "Use the approved beats and timings. Return a short shot list with cue, composition, fixed reference point, exact action, occlusion order and one risk per shot. Use anatomical left and right from the subject's perspective. Specify the visible thumb and which arm is already painted. Identify the most useful pose to inspect. For every major turn give the starting state, action, spoken cue, visible consequence, asset source and execution technique. Consider all suitable animation, visual effects, graphics and mixed media, including methods outside the supplied examples. For film essays pair exact commentary images with newly staged scenes showing the idea through original secondary characters. When a named subject cannot be animated, invent a distinct witness, worker or community with a new appearance and action. Identify the Google Flow assets and local layers to produce. Pick the hardest shot to test muted. Flag repeated stills and camera moves that leave the central action unseen."
+    ],
+    "sound-check": [
+      "gemini",
+      "If you can hear the supplied audio, report up to three timestamped distractions and the smallest useful edit. Listen for obscured consonants, music rising in each pause, repeated sounds, bells, abrupt edits, changes of perspective and missing tails. Compare the sparse and fuller cuts if supplied. Identify what the extra layer contributes. If you cannot hear audio, report unavailable. Reject interchangeable corporate music, stationary pitches, electronic pings, abrasive highs, repeated fillers, cue gaps, distracting switches and hidden melody. Identify the musical idea and how it changes at the story turn. If interchangeable, request recomposition with a specific musical change."
+    ],
+    "review": [
+      "gemini",
+      "Inspect the review packet independently. Report only the requested JSON."
+    ],
+    "art": [
+      "flow",
+      "Make one original still in the specified frame. Follow the described viewpoint, materials and lighting. Use the reference images only for their stated purposes. For an original character or layer, follow the brief’s silhouette, joint spacing, lighting and isolation requirements. Use original faces and costume designs."
+    ],
+    "motion": [
+      "flow",
+      "Use the supplied still as the starting ingredient. Animate it as directed in the shot brief. Follow the specified timing, camera path and changes in the scene. Preserve identity, anatomy, contact and occlusion throughout. Keep unrequested elements stable."
+    ],
+    "score": [
+      "music",
+      "When the brief names a film, universe or concept, evoke its associated soundtrack through timbre, rhythm, dynamics and scale. Use the specified adaptation or the latest relevant film and write a new melody. Compose an original through-composed instrumental score for this story. Sustain the full requested duration. Develop a memorable musical idea whose rhythm, harmony and instrumental color change with the dramatic turn. Use expressive phrasing and human dynamics. Make room for a speaking voice while keeping a distinct musical line audible. Preserve the requested transition handles and let final notes resolve. Avoid corporate stock uplift, motivational chord loops, static pads, sustained hum, glassy high notes, bells, pings, ticking and trailer stingers. No vocals or sound effects."
+    ],
+    "art-direction": [
+      "gemini",
+      "Given the named beat, actual crop and continuity requirements, propose two compact treatments that differ in viewpoint and image-making process. State what reads first, a specific visible consequence, and what to leave out. Favor the treatment that makes the story clearest at phone size. For a still, put the chosen brief in result as a JSON object with mode \"create\", firstRead, aspect, subject (in action), framing, medium (how marks are made), detail (a causal material clue), light (or value structure), constraints and references (filename to role, empty object if none). Use strings for all except references. Only name supplied image files. Give actors their own left and right. Keep source reproductions separate. Avoid generic quality tags and decorative period effects. For action scenes plan a readable silhouette, separate moving parts, independent props, foreground cover and a clean background plate. When an existing character is unavailable, invent a distinct participant in a different situation that expresses the same idea."
+    ],
+    "art-check": [
+      "gemini",
+      "Read the supplied artwork independently, with captions hidden. Describe what you noticed first and what happened, before guessing any intended message. Name the visible clue. Flag the largest concrete obstacle at small size, implausible contact, duplicate anatomy, copied faces, invented lettering, stray gloss, lighting or medium drift. Point to its location. Suggest one change and specify what must stay fixed. If ambiguous, say so. Do not infer history from an illustration."
+    ],
+    "sound-plan": [
+      "gemini",
+      "For a film, fictional universe or concept with a distinctive soundtrack, use Google Flow Music to create an original score reminiscent of that music. Prefer the adaptation named in the brief. Otherwise use the latest relevant film as the reference. Match the atmosphere, instrumentation, rhythm and scale with a fresh motif. Include the reference and specific musical traits in each Flow Music brief. Map continuous music to the narration clock from first frame to last. Group related shots into dramatic sections. Give each a motive, instrumentation, change in harmony or rhythm, a delivery note and exact transition anchor. Include handles for crossfades. Lower volume under important words without stopping music. Suggest only grounded location details and meaningful physical contacts. Reject humming, shrill accents, generic jingles and automatic transition effects. Supply an original Flow Music brief for each section with the shared musical identity, duration and exit."
+    ],
+    "narration-check": [
+      "gemini",
+      "Listen to the supplied narration audio directly, not to a transcript of it. Compare it with the supplied script line by line. Report each word, name or number that is missing, added or changed, with the time in seconds and what you heard. Note rushed passages, clipped endings and pauses that are too short. Mark every stretch longer than about 20 seconds that sounds monotonous or tiring: the same pitch pattern, speed, loudness or sentence shape line after line, or every pause the same length. Give its times and say what delivery would bring it to life. Say which lines you could not hear clearly. If you cannot hear audio, report unavailable. Check natural shifts in pitch, pace, warmth and emphasis against the subtext. Flag unintended changes of speaker identity. Identify the first predictable cadence, a missed shift of allegiance and one exact phrase to retake with different stress. Compare two opening reads if supplied."
+    ],
+    "watch": [
+      "gemini",
+      "Watch the supplied video directly with its sound, at normal speed. Describe what you noticed first and what the film shows, before guessing its intended message. Report up to five timestamped problems a viewer would notice: unreadable or clipped text, a picture that contradicts the narration, abrupt or frozen picture, sound that masks speech or repeats, and an ending that cuts off. Suggest the smallest fix for each. If you cannot play video or hear its sound, say which and report unavailable. Judge fiction against the stated world rules. Check whether the music and delivery respond to the same dramatic turns without giving away reveals. For crossovers locate the longest stretch that forgets the film, an inert image sequence and the moment the comparison changed your mind. Report timestamps. Flag any stretch where stills or camera drift hide a decision or consequence. Suggest a specific original performance, animation or graphic that would show it."
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "cues": [
+    {"kind": "ambience", "file": "assets/far-shore.flac", "start": 0.1, "end": 10.62, "fadeIn": 1.7, "fadeOut": 1.1, "gain": 0.75, "reason": "The tower stands inland. Keep the sea barely audible across the cut to the walk."},
+    {"kind": "effect", "file": "assets/sand.flac", "start": 8.42, "end": 9.27, "fadeIn": 0.01, "fadeOut": 0.16, "gain": 0.85, "reason": "One shoe shifts in loose sand during the walk. Let the listener imagine the rest."},
+    {"kind": "ambience", "file": "assets/breaker.flac", "start": 13.23, "end": 21.75, "fadeIn": 1.5, "fadeOut": 1.12, "gain": 0.66, "reason": "Bring the surf into the foreground as the shoreline approaches the tower. Let it recede under the distance."}
+  ],
+  "quiet": [
+    {"start": 10.7, "end": 13.12, "reason": "Leave the turn in the story to the narrator."}
+  ]
+}

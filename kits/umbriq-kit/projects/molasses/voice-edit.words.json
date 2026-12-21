@@ -1,0 +1,1193 @@
+{
+ "unit": "seconds from the start of the take",
+ "words": [
+  {
+   "text": "On",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "text": "the",
+   "start": 0.16,
+   "end": 0.16
+  },
+  {
+   "text": "fifteenth",
+   "start": 0.16,
+   "end": 0.8
+  },
+  {
+   "text": "of",
+   "start": 0.8,
+   "end": 0.96
+  },
+  {
+   "text": "January",
+   "start": 0.96,
+   "end": 1.6
+  },
+  {
+   "text": "nineteen",
+   "start": 1.6,
+   "end": 2.24
+  },
+  {
+   "text": "nineteen",
+   "start": 2.24,
+   "end": 2.8
+  },
+  {
+   "text": "Boston",
+   "start": 3.28,
+   "end": 3.76
+  },
+  {
+   "text": "finally",
+   "start": 3.92,
+   "end": 4.32
+  },
+  {
+   "text": "warmed",
+   "start": 4.32,
+   "end": 4.72
+  },
+  {
+   "text": "up",
+   "start": 4.72,
+   "end": 5.04
+  },
+  {
+   "text": "After",
+   "start": 5.68,
+   "end": 5.92
+  },
+  {
+   "text": "days",
+   "start": 5.92,
+   "end": 6.48
+  },
+  {
+   "text": "of",
+   "start": 6.48,
+   "end": 6.56
+  },
+  {
+   "text": "frost",
+   "start": 6.72,
+   "end": 7.12
+  },
+  {
+   "text": "it",
+   "start": 7.28,
+   "end": 7.44
+  },
+  {
+   "text": "climbed",
+   "start": 7.44,
+   "end": 7.92
+  },
+  {
+   "text": "past",
+   "start": 7.92,
+   "end": 8.24
+  },
+  {
+   "text": "forty",
+   "start": 8.4,
+   "end": 8.72
+  },
+  {
+   "text": "degrees",
+   "start": 8.72,
+   "end": 9.36
+  },
+  {
+   "text": "and",
+   "start": 9.68,
+   "end": 9.76
+  },
+  {
+   "text": "the",
+   "start": 9.76,
+   "end": 9.84
+  },
+  {
+   "text": "North",
+   "start": 9.84,
+   "end": 10.24
+  },
+  {
+   "text": "End",
+   "start": 10.24,
+   "end": 10.56
+  },
+  {
+   "text": "was",
+   "start": 10.56,
+   "end": 10.72
+  },
+  {
+   "text": "busy",
+   "start": 10.72,
+   "end": 11.2
+  },
+  {
+   "text": "at",
+   "start": 11.2,
+   "end": 11.2
+  },
+  {
+   "text": "lunchtime",
+   "start": 11.28,
+   "end": 11.84
+  },
+  {
+   "text": "Over",
+   "start": 12.871,
+   "end": 13.111
+  },
+  {
+   "text": "Commercial",
+   "start": 13.111,
+   "end": 13.671
+  },
+  {
+   "text": "Street",
+   "start": 13.671,
+   "end": 14.071
+  },
+  {
+   "text": "stood",
+   "start": 14.071,
+   "end": 14.391
+  },
+  {
+   "text": "a",
+   "start": 14.391,
+   "end": 14.391
+  },
+  {
+   "text": "steel",
+   "start": 14.391,
+   "end": 14.951
+  },
+  {
+   "text": "tank",
+   "start": 14.951,
+   "end": 15.431
+  },
+  {
+   "text": "fifty",
+   "start": 15.591,
+   "end": 15.911
+  },
+  {
+   "text": "feet",
+   "start": 15.911,
+   "end": 16.231
+  },
+  {
+   "text": "tall",
+   "start": 16.311,
+   "end": 16.791
+  },
+  {
+   "text": "full",
+   "start": 17.191,
+   "end": 17.351
+  },
+  {
+   "text": "of",
+   "start": 17.351,
+   "end": 17.431
+  },
+  {
+   "text": "molasses",
+   "start": 17.431,
+   "end": 18.071
+  },
+  {
+   "text": "from",
+   "start": 18.071,
+   "end": 18.231
+  },
+  {
+   "text": "the",
+   "start": 18.231,
+   "end": 18.311
+  },
+  {
+   "text": "Caribbean",
+   "start": 18.311,
+   "end": 18.951
+  },
+  {
+   "text": "Its",
+   "start": 19.591,
+   "end": 19.751
+  },
+  {
+   "text": "owner",
+   "start": 19.751,
+   "end": 20.071
+  },
+  {
+   "text": "turned",
+   "start": 20.071,
+   "end": 20.471
+  },
+  {
+   "text": "the",
+   "start": 20.471,
+   "end": 20.551
+  },
+  {
+   "text": "syrup",
+   "start": 20.551,
+   "end": 20.951
+  },
+  {
+   "text": "into",
+   "start": 20.951,
+   "end": 21.191
+  },
+  {
+   "text": "alcohol",
+   "start": 21.271,
+   "end": 21.751
+  },
+  {
+   "text": "for",
+   "start": 21.751,
+   "end": 21.911
+  },
+  {
+   "text": "drinks",
+   "start": 21.991,
+   "end": 22.391
+  },
+  {
+   "text": "and",
+   "start": 22.391,
+   "end": 22.551
+  },
+  {
+   "text": "munitions",
+   "start": 22.551,
+   "end": 23.191
+  },
+  {
+   "text": "The",
+   "start": 23.991,
+   "end": 24.071
+  },
+  {
+   "text": "tank",
+   "start": 24.071,
+   "end": 24.471
+  },
+  {
+   "text": "went",
+   "start": 24.471,
+   "end": 24.631
+  },
+  {
+   "text": "up",
+   "start": 24.711,
+   "end": 24.871
+  },
+  {
+   "text": "in",
+   "start": 24.871,
+   "end": 24.951
+  },
+  {
+   "text": "a",
+   "start": 24.951,
+   "end": 25.031
+  },
+  {
+   "text": "hurry",
+   "start": 25.031,
+   "end": 25.511
+  },
+  {
+   "text": "in",
+   "start": 25.511,
+   "end": 25.671
+  },
+  {
+   "text": "nineteen",
+   "start": 25.671,
+   "end": 26.071
+  },
+  {
+   "text": "fifteen",
+   "start": 26.071,
+   "end": 26.711
+  },
+  {
+   "text": "overseen",
+   "start": 27.031,
+   "end": 27.591
+  },
+  {
+   "text": "by",
+   "start": 27.591,
+   "end": 27.751
+  },
+  {
+   "text": "the",
+   "start": 27.751,
+   "end": 27.831
+  },
+  {
+   "text": "company's",
+   "start": 27.831,
+   "end": 28.311
+  },
+  {
+   "text": "treasurer",
+   "start": 28.311,
+   "end": 28.791
+  },
+  {
+   "text": "who",
+   "start": 29.111,
+   "end": 29.191
+  },
+  {
+   "text": "had",
+   "start": 29.191,
+   "end": 29.351
+  },
+  {
+   "text": "no",
+   "start": 29.351,
+   "end": 29.751
+  },
+  {
+   "text": "engineering",
+   "start": 29.751,
+   "end": 30.311
+  },
+  {
+   "text": "background",
+   "start": 30.311,
+   "end": 30.951
+  },
+  {
+   "text": "Nobody",
+   "start": 31.591,
+   "end": 32.071
+  },
+  {
+   "text": "tested",
+   "start": 32.071,
+   "end": 32.551
+  },
+  {
+   "text": "it",
+   "start": 32.551,
+   "end": 32.711
+  },
+  {
+   "text": "properly",
+   "start": 32.711,
+   "end": 33.111
+  },
+  {
+   "text": "with",
+   "start": 33.111,
+   "end": 33.271
+  },
+  {
+   "text": "water",
+   "start": 33.271,
+   "end": 33.671
+  },
+  {
+   "text": "It",
+   "start": 34.151,
+   "end": 34.311
+  },
+  {
+   "text": "leaked",
+   "start": 34.311,
+   "end": 34.791
+  },
+  {
+   "text": "from",
+   "start": 34.791,
+   "end": 34.951
+  },
+  {
+   "text": "the",
+   "start": 34.951,
+   "end": 34.951
+  },
+  {
+   "text": "start",
+   "start": 34.951,
+   "end": 35.511
+  },
+  {
+   "text": "and",
+   "start": 35.751,
+   "end": 35.911
+  },
+  {
+   "text": "kids",
+   "start": 35.911,
+   "end": 36.311
+  },
+  {
+   "text": "brought",
+   "start": 36.311,
+   "end": 36.551
+  },
+  {
+   "text": "pails",
+   "start": 36.631,
+   "end": 37.111
+  },
+  {
+   "text": "to",
+   "start": 37.111,
+   "end": 37.191
+  },
+  {
+   "text": "catch",
+   "start": 37.191,
+   "end": 37.511
+  },
+  {
+   "text": "the",
+   "start": 37.511,
+   "end": 37.671
+  },
+  {
+   "text": "drips",
+   "start": 37.671,
+   "end": 38.151
+  },
+  {
+   "text": "The",
+   "start": 38.631,
+   "end": 38.711
+  },
+  {
+   "text": "company",
+   "start": 38.711,
+   "end": 39.191
+  },
+  {
+   "text": "painted",
+   "start": 39.191,
+   "end": 39.591
+  },
+  {
+   "text": "it",
+   "start": 39.591,
+   "end": 39.671
+  },
+  {
+   "text": "brown",
+   "start": 39.671,
+   "end": 40.151
+  },
+  {
+   "text": "A",
+   "start": 40.871,
+   "end": 40.951
+  },
+  {
+   "text": "few",
+   "start": 40.951,
+   "end": 41.191
+  },
+  {
+   "text": "days",
+   "start": 41.191,
+   "end": 41.431
+  },
+  {
+   "text": "earlier",
+   "start": 41.511,
+   "end": 41.911
+  },
+  {
+   "text": "it",
+   "start": 42.151,
+   "end": 42.231
+  },
+  {
+   "text": "had",
+   "start": 42.231,
+   "end": 42.311
+  },
+  {
+   "text": "been",
+   "start": 42.311,
+   "end": 42.471
+  },
+  {
+   "text": "topped",
+   "start": 42.471,
+   "end": 42.871
+  },
+  {
+   "text": "up",
+   "start": 42.871,
+   "end": 43.111
+  },
+  {
+   "text": "with",
+   "start": 43.111,
+   "end": 43.191
+  },
+  {
+   "text": "warm",
+   "start": 43.191,
+   "end": 43.591
+  },
+  {
+   "text": "molasses",
+   "start": 43.591,
+   "end": 44.311
+  },
+  {
+   "text": "A",
+   "start": 44.791,
+   "end": 44.871
+  },
+  {
+   "text": "little",
+   "start": 44.871,
+   "end": 45.111
+  },
+  {
+   "text": "after",
+   "start": 45.191,
+   "end": 45.431
+  },
+  {
+   "text": "noon",
+   "start": 45.431,
+   "end": 45.831
+  },
+  {
+   "text": "the",
+   "start": 46.151,
+   "end": 46.231
+  },
+  {
+   "text": "walls",
+   "start": 46.231,
+   "end": 46.711
+  },
+  {
+   "text": "split",
+   "start": 46.711,
+   "end": 47.351
+  },
+  {
+   "text": "About",
+   "start": 48.458,
+   "end": 48.698
+  },
+  {
+   "text": "two",
+   "start": 48.778,
+   "end": 49.018
+  },
+  {
+   "text": "point",
+   "start": 49.018,
+   "end": 49.338
+  },
+  {
+   "text": "three",
+   "start": 49.338,
+   "end": 49.738
+  },
+  {
+   "text": "million",
+   "start": 49.738,
+   "end": 50.378
+  },
+  {
+   "text": "gallons",
+   "start": 50.378,
+   "end": 50.858
+  },
+  {
+   "text": "came",
+   "start": 50.858,
+   "end": 51.098
+  },
+  {
+   "text": "out",
+   "start": 51.098,
+   "end": 51.258
+  },
+  {
+   "text": "at",
+   "start": 51.258,
+   "end": 51.338
+  },
+  {
+   "text": "once",
+   "start": 51.338,
+   "end": 51.898
+  },
+  {
+   "text": "at",
+   "start": 52.138,
+   "end": 52.218
+  },
+  {
+   "text": "around",
+   "start": 52.218,
+   "end": 52.538
+  },
+  {
+   "text": "thirty-five",
+   "start": 52.538,
+   "end": 53.338
+  },
+  {
+   "text": "miles",
+   "start": 53.338,
+   "end": 53.658
+  },
+  {
+   "text": "an",
+   "start": 53.658,
+   "end": 53.738
+  },
+  {
+   "text": "hour",
+   "start": 53.738,
+   "end": 54.058
+  },
+  {
+   "text": "The",
+   "start": 54.698,
+   "end": 54.778
+  },
+  {
+   "text": "wave",
+   "start": 54.778,
+   "end": 55.178
+  },
+  {
+   "text": "shoved",
+   "start": 55.178,
+   "end": 55.658
+  },
+  {
+   "text": "buildings",
+   "start": 55.658,
+   "end": 56.138
+  },
+  {
+   "text": "off",
+   "start": 56.138,
+   "end": 56.298
+  },
+  {
+   "text": "their",
+   "start": 56.298,
+   "end": 56.378
+  },
+  {
+   "text": "foundations",
+   "start": 56.378,
+   "end": 57.258
+  },
+  {
+   "text": "and",
+   "start": 57.418,
+   "end": 57.578
+  },
+  {
+   "text": "buckled",
+   "start": 57.658,
+   "end": 58.058
+  },
+  {
+   "text": "the",
+   "start": 58.058,
+   "end": 58.138
+  },
+  {
+   "text": "elevated",
+   "start": 58.138,
+   "end": 58.698
+  },
+  {
+   "text": "railway",
+   "start": 58.698,
+   "end": 59.178
+  },
+  {
+   "text": "Then",
+   "start": 59.978,
+   "end": 60.298
+  },
+  {
+   "text": "the",
+   "start": 60.298,
+   "end": 60.298
+  },
+  {
+   "text": "cold",
+   "start": 60.458,
+   "end": 60.938
+  },
+  {
+   "text": "made",
+   "start": 60.938,
+   "end": 61.098
+  },
+  {
+   "text": "it",
+   "start": 61.098,
+   "end": 61.178
+  },
+  {
+   "text": "worse",
+   "start": 61.178,
+   "end": 61.738
+  },
+  {
+   "text": "Harvard",
+   "start": 62.378,
+   "end": 62.698
+  },
+  {
+   "text": "researchers",
+   "start": 62.698,
+   "end": 63.338
+  },
+  {
+   "text": "found",
+   "start": 63.338,
+   "end": 63.658
+  },
+  {
+   "text": "that",
+   "start": 63.658,
+   "end": 63.818
+  },
+  {
+   "text": "cooling",
+   "start": 63.818,
+   "end": 64.218
+  },
+  {
+   "text": "molasses",
+   "start": 64.218,
+   "end": 64.778
+  },
+  {
+   "text": "by",
+   "start": 64.778,
+   "end": 64.938
+  },
+  {
+   "text": "about",
+   "start": 64.938,
+   "end": 65.178
+  },
+  {
+   "text": "eighteen",
+   "start": 65.258,
+   "end": 65.738
+  },
+  {
+   "text": "degrees",
+   "start": 65.738,
+   "end": 66.058
+  },
+  {
+   "text": "Fahrenheit",
+   "start": 66.058,
+   "end": 66.698
+  },
+  {
+   "text": "makes",
+   "start": 66.938,
+   "end": 67.178
+  },
+  {
+   "text": "it",
+   "start": 67.178,
+   "end": 67.258
+  },
+  {
+   "text": "more",
+   "start": 67.258,
+   "end": 67.498
+  },
+  {
+   "text": "than",
+   "start": 67.498,
+   "end": 67.658
+  },
+  {
+   "text": "ten",
+   "start": 67.658,
+   "end": 68.058
+  },
+  {
+   "text": "times",
+   "start": 68.058,
+   "end": 68.538
+  },
+  {
+   "text": "thicker",
+   "start": 68.618,
+   "end": 68.938
+  },
+  {
+   "text": "As",
+   "start": 69.738,
+   "end": 69.898
+  },
+  {
+   "text": "the",
+   "start": 69.898,
+   "end": 70.058
+  },
+  {
+   "text": "afternoon",
+   "start": 70.058,
+   "end": 70.538
+  },
+  {
+   "text": "cooled",
+   "start": 70.538,
+   "end": 71.018
+  },
+  {
+   "text": "the",
+   "start": 71.258,
+   "end": 71.338
+  },
+  {
+   "text": "syrup",
+   "start": 71.338,
+   "end": 71.738
+  },
+  {
+   "text": "held",
+   "start": 71.738,
+   "end": 72.138
+  },
+  {
+   "text": "people",
+   "start": 72.138,
+   "end": 72.458
+  },
+  {
+   "text": "where",
+   "start": 72.458,
+   "end": 72.618
+  },
+  {
+   "text": "they",
+   "start": 72.618,
+   "end": 72.778
+  },
+  {
+   "text": "fell",
+   "start": 72.778,
+   "end": 73.258
+  },
+  {
+   "text": "Twenty-one",
+   "start": 74.318,
+   "end": 75.118
+  },
+  {
+   "text": "died",
+   "start": 75.118,
+   "end": 75.518
+  },
+  {
+   "text": "and",
+   "start": 75.838,
+   "end": 75.918
+  },
+  {
+   "text": "about",
+   "start": 75.918,
+   "end": 76.078
+  },
+  {
+   "text": "a",
+   "start": 76.078,
+   "end": 76.158
+  },
+  {
+   "text": "hundred",
+   "start": 76.158,
+   "end": 76.558
+  },
+  {
+   "text": "and",
+   "start": 76.558,
+   "end": 76.638
+  },
+  {
+   "text": "fifty",
+   "start": 76.718,
+   "end": 77.038
+  },
+  {
+   "text": "were",
+   "start": 77.038,
+   "end": 77.198
+  },
+  {
+   "text": "hurt",
+   "start": 77.198,
+   "end": 77.598
+  },
+  {
+   "text": "The",
+   "start": 78.318,
+   "end": 78.398
+  },
+  {
+   "text": "company",
+   "start": 78.398,
+   "end": 78.878
+  },
+  {
+   "text": "blamed",
+   "start": 78.878,
+   "end": 79.198
+  },
+  {
+   "text": "anarchists",
+   "start": 79.278,
+   "end": 79.998
+  },
+  {
+   "text": "In",
+   "start": 80.478,
+   "end": 80.638
+  },
+  {
+   "text": "nineteen",
+   "start": 80.638,
+   "end": 81.038
+  },
+  {
+   "text": "twenty-five",
+   "start": 81.038,
+   "end": 81.758
+  },
+  {
+   "text": "a",
+   "start": 81.998,
+   "end": 82.078
+  },
+  {
+   "text": "court-appointed",
+   "start": 82.078,
+   "end": 82.798
+  },
+  {
+   "text": "auditor",
+   "start": 82.878,
+   "end": 83.358
+  },
+  {
+   "text": "blamed",
+   "start": 83.358,
+   "end": 83.678
+  },
+  {
+   "text": "the",
+   "start": 83.678,
+   "end": 83.758
+  },
+  {
+   "text": "company",
+   "start": 83.758,
+   "end": 84.318
+  },
+  {
+   "text": "The",
+   "start": 84.958,
+   "end": 84.958
+  },
+  {
+   "text": "historian",
+   "start": 84.958,
+   "end": 85.598
+  },
+  {
+   "text": "Stephen",
+   "start": 85.598,
+   "end": 85.998
+  },
+  {
+   "text": "Puleo",
+   "start": 85.998,
+   "end": 86.558
+  },
+  {
+   "text": "calls",
+   "start": 86.798,
+   "end": 87.118
+  },
+  {
+   "text": "that",
+   "start": 87.118,
+   "end": 87.278
+  },
+  {
+   "text": "case",
+   "start": 87.278,
+   "end": 87.598
+  },
+  {
+   "text": "one",
+   "start": 87.598,
+   "end": 87.918
+  },
+  {
+   "text": "reason",
+   "start": 87.918,
+   "end": 88.318
+  },
+  {
+   "text": "engineers",
+   "start": 88.318,
+   "end": 88.958
+  },
+  {
+   "text": "now",
+   "start": 88.958,
+   "end": 89.118
+  },
+  {
+   "text": "sign",
+   "start": 89.118,
+   "end": 89.678
+  },
+  {
+   "text": "and",
+   "start": 89.678,
+   "end": 89.758
+  },
+  {
+   "text": "seal",
+   "start": 89.758,
+   "end": 90.238
+  },
+  {
+   "text": "their",
+   "start": 90.238,
+   "end": 90.398
+  },
+  {
+   "text": "plans",
+   "start": 90.398,
+   "end": 90.958
+  },
+  {
+   "text": "Where",
+   "start": 91.717,
+   "end": 91.903
+  },
+  {
+   "text": "the",
+   "start": 91.903,
+   "end": 91.996
+  },
+  {
+   "text": "tank",
+   "start": 91.996,
+   "end": 92.369
+  },
+  {
+   "text": "stood",
+   "start": 92.369,
+   "end": 92.741
+  },
+  {
+   "text": "there",
+   "start": 93.02,
+   "end": 93.206
+  },
+  {
+   "text": "are",
+   "start": 93.206,
+   "end": 93.299
+  },
+  {
+   "text": "ball",
+   "start": 93.299,
+   "end": 93.578
+  },
+  {
+   "text": "fields",
+   "start": 93.578,
+   "end": 94.136
+  },
+  {
+   "text": "now",
+   "start": 94.136,
+   "end": 94.508
+  },
+  {
+   "text": "and",
+   "start": 94.787,
+   "end": 94.88
+  },
+  {
+   "text": "a",
+   "start": 94.88,
+   "end": 94.88
+  },
+  {
+   "text": "small",
+   "start": 94.88,
+   "end": 95.345
+  },
+  {
+   "text": "plaque",
+   "start": 95.438,
+   "end": 95.996
+  }
+ ],
+ "edits": [
+  [
+   "gap",
+   12.115,
+   0.75
+  ],
+  [
+   "gap",
+   46.824979166666665,
+   0.85
+  ],
+  [
+   "gap",
+   71.98497916666666,
+   0.5
+  ],
+  [
+   "stretch",
+   89.335,
+   93.45414583333333,
+   0.86
+  ]
+ ]
+}

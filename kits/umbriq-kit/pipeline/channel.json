@@ -1,0 +1,18 @@
+{
+  "channel": "UMBRIQ",
+  "format": {
+    "layout": "vertical",
+    "design": [
+      480,
+      854
+    ],
+    "output_width": 1080,
+    "fps": 30
+  },
+  "loudness": {
+    "integrated": -14,
+    "true_peak": -1.5
+  },
+  "engine": "fish-web",
+  "engine_note": "fish-web is the channel narrator (the creator's Fish Audio S3 Pro web app, settings in voice/speaker.json; choose the voice there or design one per film). file takes a recording. There is no local draft voice."
+}

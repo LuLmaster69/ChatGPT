@@ -1,0 +1,9 @@
+{
+  "mode": "edit",
+  "aspect": "16:9",
+  "firstRead": "The broken path is clear before the tower draws attention.",
+  "base": "study.png",
+  "references": {"study.png": "the full composition, shape boundaries and print technique."},
+  "change": "the black shading on the lighthouse. Replace the dense hatch with three short strokes along its shaded side, so the broken dune remains the darkest edge.",
+  "preserve": "tower outline, path, footprint spacing, root shapes, waterline, two ink colours, margins and crop."
+}

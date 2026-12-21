@@ -1,0 +1,162 @@
+{
+  "verdict": "FAIL",
+  "fails": [
+    "paragraph 2 at 191 wpm",
+    "only 0.24 s between paragraphs 4 and 5",
+    "paragraph 8 at 215 wpm"
+  ],
+  "advice": [
+    "paragraph 2: slow down, it sounds rushed",
+    "leave a full breath after paragraph 4",
+    "paragraph 8: slow down, it sounds rushed"
+  ],
+  "script_notes": [],
+  "metrics": {
+    "duration_s": 76.605,
+    "speech_s": 69.76,
+    "coverage": 1.0,
+    "wpm": 170.3,
+    "rate_cv": 0.127,
+    "pause_sentence_mean": 0.44,
+    "pause_paragraph_mean": 0.662,
+    "pause_max": 0.8,
+    "pitch_median_hz": 132.6,
+    "pitch_range_st": 13.71,
+    "rising_end_share": 0.22,
+    "loud_std_db": 4.27
+  },
+  "limits": {
+    "coverage": 0.97,
+    "wpm": [
+      125,
+      172
+    ],
+    "rate_cv": 0.07,
+    "pause_sentence": 0.28,
+    "pause_paragraph": 0.55,
+    "pause_max": 2.2,
+    "pause_paragraph_min": 0.45,
+    "para_wpm": [
+      112,
+      188
+    ],
+    "pitch_range": 4.0,
+    "rising_ends": 0.35,
+    "loud_std": 2.0
+  },
+  "paragraphs": [
+    {
+      "para": 1,
+      "start": 0.0,
+      "end": 9.84,
+      "wpm": 164.7,
+      "gap_after": 0.72
+    },
+    {
+      "para": 2,
+      "start": 10.56,
+      "end": 20.32,
+      "wpm": 190.6,
+      "gap_after": 0.8
+    },
+    {
+      "para": 3,
+      "start": 21.12,
+      "end": 32.88,
+      "wpm": 153.1,
+      "gap_after": 0.72
+    },
+    {
+      "para": 4,
+      "start": 33.6,
+      "end": 41.84,
+      "wpm": 131.1,
+      "gap_after": 0.24
+    },
+    {
+      "para": 5,
+      "start": 42.07,
+      "end": 51.51,
+      "wpm": 184.3,
+      "gap_after": 0.72
+    },
+    {
+      "para": 6,
+      "start": 52.23,
+      "end": 62.31,
+      "wpm": 148.8,
+      "gap_after": 0.72
+    },
+    {
+      "para": 7,
+      "start": 63.03,
+      "end": 67.35,
+      "wpm": 125.0,
+      "gap_after": 0.72
+    },
+    {
+      "para": 8,
+      "start": 68.07,
+      "end": 76.15,
+      "wpm": 215.3,
+      "gap_after": null
+    }
+  ],
+  "differences": [],
+  "sentence_ends": [
+    {
+      "sentence": "When the Cape Hatteras lighthouse was finished in eighteen s",
+      "slope_st_per_s": 10.78,
+      "lift_st": 2.75,
+      "end_vs_sentence_st": -3.02
+    },
+    {
+      "sentence": "That's a long walk over sand and dunes.",
+      "slope_st_per_s": 9.08,
+      "lift_st": 2.07,
+      "end_vs_sentence_st": -3.45
+    },
+    {
+      "sentence": "Every storm took a little more of it, and by nineteen sevent",
+      "slope_st_per_s": -52.29,
+      "lift_st": -3.6,
+      "end_vs_sentence_st": -4.26
+    },
+    {
+      "sentence": "People tried just about everything to hold the sea back: san",
+      "slope_st_per_s": -50.51,
+      "lift_st": -7.04,
+      "end_vs_sentence_st": -0.82
+    },
+    {
+      "sentence": "None of it held for long.",
+      "slope_st_per_s": 1.86,
+      "lift_st": 0.49,
+      "end_vs_sentence_st": -4.35
+    },
+    {
+      "sentence": "In nineteen eighty-eight, the National Academy of Sciences s",
+      "slope_st_per_s": 5.56,
+      "lift_st": 1.27,
+      "end_vs_sentence_st": -4.83
+    },
+    {
+      "sentence": "A lot of people weren't convinced.",
+      "slope_st_per_s": 11.66,
+      "lift_st": 2.94,
+      "end_vs_sentence_st": -0.04
+    },
+    {
+      "sentence": "The tower was nearly five thousand tons of brick and stone, ",
+      "slope_st_per_s": 26.57,
+      "lift_st": 7.2,
+      "end_vs_sentence_st": 2.4
+    },
+    {
+      "sentence": "In June nineteen ninety-nine, engineers lifted it off its fo",
+      "slope_st_per_s": -64.92,
+      "lift_st": -3.88,
+      "end_vs_sentence_st": -6.12
+    }
+  ]
+}

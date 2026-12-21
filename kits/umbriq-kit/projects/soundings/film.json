@@ -1,0 +1,184 @@
+{
+  "title": "What came up on the line?",
+  "channel": "Ordinary Time Machine",
+  "language": "eng",
+  "locale": "en-US",
+  "fps": 24,
+  "duration": 40,
+  "layout": "wide",
+  "images": {},
+  "voice": null,
+  "credits": "Original demonstration. Diagrammatic scale and composite scene. Sounding lead and line, National Maritime Museum, Greenwich, object 42888. NIST, How Do You Measure the Depth of the Ocean?",
+  "shots": [
+    {
+      "at": 0,
+      "kind": "offshore",
+      "label": "AT SEA",
+      "title": "What lies beneath\nthe keel?",
+      "beat": "question",
+      "look": "Moon to the ship. The hull hides the answer.",
+      "read": [
+        {
+          "ready": 0.75,
+          "until": 6.32,
+          "type": "text",
+          "text": "AT SEA · What lies beneath the keel?"
+        }
+      ]
+    },
+    {
+      "at": 7,
+      "kind": "line",
+      "label": "THE MARKED LINE",
+      "title": "The rope tells you\nthe depth.",
+      "beat": "orient",
+      "look": "Follow the descending lead. Count no exact depth in this diagram.",
+      "read": [
+        {
+          "ready": 7.75,
+          "until": 14.32,
+          "type": "text",
+          "text": "THE MARKED LINE · The rope tells you the depth."
+        }
+      ]
+    },
+    {
+      "at": 15,
+      "kind": "specimen",
+      "label": "THE HOLLOW BASE",
+      "title": "Why fill it\nwith fat?",
+      "beat": "clue",
+      "look": "Follow the line to the orange hollow at the lower edge of the lead.",
+      "read": [
+        {
+          "ready": 15.75,
+          "until": 22.32,
+          "type": "text",
+          "text": "THE HOLLOW BASE · Why fill it with fat?"
+        }
+      ]
+    },
+    {
+      "at": 23,
+      "kind": "sample",
+      "label": "ON THE SEABED",
+      "title": "The weight sinks\ninto the sand.",
+      "beat": "mechanism",
+      "look": "Keep the rim visible throughout contact and lift.",
+      "read": [
+        {
+          "ready": 23.75,
+          "until": 30.82,
+          "type": "text",
+          "text": "ON THE SEABED · The weight sinks into the sand."
+        },
+        {
+          "type": "anticipation",
+          "text": "Wait for contact",
+          "ready": 23.36,
+          "until": 25.98
+        }
+      ]
+    },
+    {
+      "at": 31.5,
+      "kind": "return",
+      "label": "BACK ON DECK",
+      "title": "The fat holds\ngrains of sand.",
+      "beat": "answer",
+      "look": "Look straight into the same orange hollow. Hold on the grains.",
+      "read": [
+        {
+          "ready": 32.25,
+          "until": 39.32,
+          "type": "text",
+          "text": "BACK ON DECK · The fat holds grains of sand."
+        },
+        {
+          "type": "reveal",
+          "text": "Sand in the recess",
+          "ready": 35.55,
+          "until": 39.08
+        }
+      ]
+    }
+  ],
+  "audit": [
+    3.5,
+    8,
+    11.75,
+    18,
+    21,
+    24.5,
+    27.7,
+    30.25,
+    32.5,
+    35.5,
+    39.83
+  ],
+  "score": {
+    "music": 0.51,
+    "effects": 0.47,
+    "fade": 2.6,
+    "pulse": false,
+    "semitones": 5
+  },
+  "cues": [
+    {
+      "type": "wash",
+      "t": 0,
+      "duration": 8.4,
+      "gain": 0.88
+    },
+    {
+      "type": "wind",
+      "t": 0.1,
+      "duration": 7,
+      "gain": 0.86
+    },
+    {
+      "type": "water",
+      "t": 6,
+      "duration": 10,
+      "gain": 0.45
+    },
+    {
+      "type": "cloth",
+      "t": 9,
+      "duration": 3.4,
+      "gain": 0.52
+    },
+    {
+      "type": "room",
+      "t": 14.2,
+      "duration": 10,
+      "gain": 0.77
+    },
+    {
+      "type": "water",
+      "t": 21,
+      "duration": 11,
+      "gain": 0.55
+    },
+    {
+      "type": "sand",
+      "t": 25.8,
+      "duration": 2,
+      "gain": 0.72
+    },
+    {
+      "type": "cloth",
+      "t": 28.8,
+      "duration": 2,
+      "gain": 0.62
+    },
+    {
+      "type": "wash",
+      "t": 30.4,
+      "duration": 9.6,
+      "gain": 0.52
+    }
+  ],
+  "direction": "A seafarer’s illustrated handbook at dusk. Fine ivory strokes on deep blue, orange for the clue, unhurried motion like a swell.",
+  "canvasOnly": true
+}

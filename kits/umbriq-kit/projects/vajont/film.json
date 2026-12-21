@@ -1,0 +1,20 @@
+{
+ "title":"The Dam Held. So Why Did a Town Disappear? | Opening study",
+ "channel":"Ordinary Time Machine","layout":"wide","fps":30,"duration":9,
+ "language":"eng","locale":"en-US","voice":"voice.flac","delayMs":180,
+ "credits":"Illustrative 3D reconstruction. Opening adapted from Ordinary Time Machine, Vajont, 1963. Speech generated with Fish Audio S3 Pro.",
+ "images":{"stone":"stone.jpg","water":"water.jpg","concrete":"concrete.jpg","foam":"foam.jpg","grain":"grain.jpg"},
+ "shots":[
+  {"at":0,"kind":"walk","label":"9 OCTOBER 1963","title":"Northern Italy"},
+  {"at":2.12,"kind":"slide","label":"MOUNT TOC","title":"The landslide"},
+  {"at":3.88,"kind":"wave","label":"VAJONT","title":"Over the crest"},
+  {"at":5.89,"kind":"face","label":"VAJONT DAM","title":"The dam held."}
+ ],
+ "audit":[0.15,1.63,2.28,3.50,4.22,5.34,6.5,7.86,8.67],
+ "score":{"music":0.7,"effects":0.75,"pulse":false,"fade":1.2},
+ "cues":[
+  {"type":"wind","t":0,"duration":3.2},{"type":"step","t":0.12},{"type":"step","t":0.687},
+  {"type":"step","t":1.254},{"type":"step","t":1.821},{"type":"rumble","t":1.7,"duration":3.8},
+  {"type":"boom","t":2.62},{"type":"water","t":3.62,"duration":2.38},{"type":"bell","t":5.95,"freq":392}
+ ]
+}

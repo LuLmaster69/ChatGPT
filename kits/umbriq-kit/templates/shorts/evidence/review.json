@@ -1,0 +1,5 @@
+{
+  "clock": "study", "samples": [0.02,0.28,0.48,0.55,0.62,0.82],
+  "vertical": [0.03,0.19,0.94,0.70], "wide": [0.07,0.38,0.94,0.98],
+  "focus": "Check printed words against the original. Preserve the source locator, qualifiers and a stable readable hold. Separate interpretation from the record."
+}

@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:02,734
+Listen to this hum.
+
+2
+00:00:04,134 --> 00:00:08,417
+Now the same hum, flipped upside down.
+
+3
+00:00:09,817 --> 00:00:14,129
+It sounds the same. Now play both at once.
+
+4
+00:00:16,329 --> 00:00:19,142
+Silence. Every peak fills a trough.
+
+5
+00:00:19,142 --> 00:00:22,114
+That's destructive interference.
+
+6
+00:00:22,164 --> 00:00:24,991
+Noise-cancelling headphones do this live:
+
+7
+00:00:24,991 --> 00:00:27,405
+a microphone hears the world, and a
+
+8
+00:00:27,405 --> 00:00:29,874
+speaker plays it back flipped.
+
+9
+00:00:29,924 --> 00:00:32,605
+It works best on steady, low drones,
+
+10
+00:00:32,605 --> 00:00:35,286
+like an engine. High sounds are left
+
+11
+00:00:35,286 --> 00:00:37,176
+to the ear cushions.
+
+12
+00:00:37,226 --> 00:00:40,243
+Put headphones on, and play it again.

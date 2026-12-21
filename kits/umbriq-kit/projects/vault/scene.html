@@ -1,0 +1,1450 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Ordinary Time Machine | The archive vault</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #07080b;
+        color: #f2f3f5;
+        font-family: Display;
+        -webkit-font-smoothing: antialiased;
+      }
+      .stage {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #07080b;
+      }
+      #glCanvas,
+      #fxCanvas {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        display: block;
+      }
+      #glCanvas {
+        z-index: 4;
+      }
+      #fxCanvas {
+        z-index: 10;
+        pointer-events: none;
+      }
+
+      .vignette {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 16;
+        background: radial-gradient(ellipse at 50% 50%, rgba(0, 0, 0, 0) 46%, rgba(4, 5, 8, 0.68) 100%);
+      }
+      .grain {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 17;
+        opacity: 0.06;
+        background-image: radial-gradient(rgba(255, 255, 255, 0.65) 0.75px, transparent 0);
+        background-size: 3px 3px;
+        mix-blend-mode: overlay;
+      }
+
+      .abs-tag {
+        position: absolute;
+        top: 26px;
+        right: 34px;
+        z-index: 28;
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: 0.04em;
+        color: rgba(235, 238, 244, 0.48);
+        opacity: 0;
+      }
+
+      .pill-wrap {
+        position: absolute;
+        inset: 0;
+        z-index: 25;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        perspective: 1100px;
+        pointer-events: none;
+        opacity: 0;
+      }
+      .otm-pill {
+        padding: 46px 96px;
+        border: 6px solid #f4f6f9;
+        border-radius: 999px;
+        font-family: Mono;
+        font-size: 74px;
+        font-weight: 500;
+        letter-spacing: 0.01em;
+        color: #f6f8fb;
+        background: rgba(8, 10, 14, 0.7);
+        box-shadow:
+          0 0 28px rgba(255, 255, 255, 0.28),
+          0 0 70px rgba(180, 210, 255, 0.18),
+          inset 0 0 24px rgba(255, 255, 255, 0.14);
+        text-shadow:
+          0 0 22px rgba(255, 255, 255, 0.45),
+          0 0 48px rgba(170, 205, 255, 0.22);
+        filter: drop-shadow(0 0 18px rgba(255, 255, 255, 0.22));
+        will-change: transform, opacity;
+      }
+
+      #tagsLayer {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 22;
+      }
+      .v-tag {
+        position: absolute;
+        transform: translate(-50%, -100%);
+        font-family: Mono;
+        font-size: 17px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        padding: 8px 16px;
+        border-radius: 3px;
+        background: rgba(7, 9, 14, 0.9);
+        color: #f8fafc;
+        border: 1.5px solid rgba(255, 255, 255, 0.42);
+        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.75);
+        white-space: nowrap;
+      }
+      .v-tag.red {
+        border-color: #f43f5e;
+        color: #fecdd3;
+        box-shadow:
+          0 0 22px rgba(244, 63, 94, 0.28),
+          0 8px 24px rgba(0, 0, 0, 0.75);
+      }
+      .v-tag.cyan {
+        border-color: #38bdf8;
+        color: #e0f2fe;
+        box-shadow:
+          0 0 22px rgba(56, 189, 248, 0.28),
+          0 8px 24px rgba(0, 0, 0, 0.75);
+      }
+      .v-tag.green {
+        border-color: #34d399;
+        color: #d1fae5;
+        box-shadow:
+          0 0 22px rgba(52, 211, 153, 0.28),
+          0 8px 24px rgba(0, 0, 0, 0.75);
+      }
+      .v-tag.amber {
+        border-color: #facc15;
+        color: #fef9c3;
+        box-shadow:
+          0 0 22px rgba(250, 204, 21, 0.28),
+          0 8px 24px rgba(0, 0, 0, 0.75);
+      }
+
+      .otm-stat-wrap {
+        position: absolute;
+        inset: 0;
+        z-index: 26;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        pointer-events: none;
+        opacity: 0;
+      }
+      .fs-eyebrow {
+        font-family: Mono;
+        font-size: 18px;
+        font-weight: 700;
+        letter-spacing: 0.24em;
+        color: #34d399;
+        margin-bottom: 14px;
+      }
+      .fs-big {
+        font-size: 162px;
+        font-weight: 800;
+        letter-spacing: -0.04em;
+        line-height: 0.98;
+        color: #f8fafc;
+        text-shadow:
+          0 0 54px rgba(52, 211, 153, 0.28),
+          0 14px 40px rgba(0, 0, 0, 0.75);
+        font-variant-numeric: tabular-nums;
+      }
+      .fs-sub {
+        margin-top: 22px;
+        font-family: Mono;
+        font-size: 20px;
+        font-weight: 600;
+        letter-spacing: 0.16em;
+        color: rgba(241, 245, 249, 0.74);
+        padding: 8px 22px;
+        border: 1px solid rgba(52, 211, 153, 0.38);
+        background: rgba(6, 14, 24, 0.72);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stage">
+      <canvas id="glCanvas" width="1920" height="1080"></canvas>
+      <canvas id="fxCanvas" width="1920" height="1080"></canvas>
+      <div
+        style="
+          position: absolute;
+          bottom: 40px;
+          left: 48px;
+          z-index: 50;
+          font: 22px Mono;
+          color: #dce3e9;
+        "
+      >
+        ILLUSTRATIVE STUDY
+      </div>
+      <div class="vignette" id="vig"></div>
+      <div class="grain"></div>
+      <div class="abs-tag" id="absTag">Illustrative study</div>
+      <div id="tagsLayer"></div>
+
+      <div class="pill-wrap" id="pillWrap">
+        <div class="otm-pill" id="otmPill">Eight digits.</div>
+      </div>
+
+      <div class="otm-stat-wrap" id="statWrap">
+        <div class="fs-eyebrow">HYPOTHETICAL COMBINATION LOCK</div>
+        <div class="fs-big" id="fsBig">100,000,000</div>
+        <div class="fs-sub">8 DIGITS / 10 CHOICES PER DIGIT</div>
+      </div>
+    </div>
+
+    <script src="/system/three.min.js"></script>
+
+    <script>
+      const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+      const lerp = (a, b, t) => a + (b - a) * t;
+      const invLerp = (a, b, v) => clamp((v - a) / (b - a));
+      const easeOut = (t) => 1 - Math.pow(1 - clamp(t), 3);
+      const easeInOut = (t) => {
+        t = clamp(t);
+        return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+      };
+
+      // Diagram placeholders are visibly marked. For a documentary use verified photographs.
+      const imgs = {};
+      function drawing(kind) {
+        const a = document.createElement("canvas");
+        a.width = 1024;
+        a.height = 820;
+        const d = a.getContext("2d");
+        d.fillStyle = "#24343d";
+        d.fillRect(0, 0, 1024, 820);
+        d.strokeStyle = "#b0dfdb";
+        d.lineWidth = 4;
+        for (let i = 0; i < 40; i++) {
+          d.fillStyle = "#b6f6ff13";
+          d.fillRect(i * 32, 0, 1, 820);
+          d.fillRect(0, i * 32, 1024, 1);
+        }
+        if (kind === 0) {
+          for (let j = 0; j < 14; j++)
+            for (let i = 0; i < 16; i++) {
+              let x = i * 76 + Math.sin(j + 0.9) * 24,
+                y = j * 68;
+              d.strokeStyle = "#9ec7c0";
+              d.strokeRect(x, y, 55, 51);
+              d.fillStyle = ["#516f74", "#698588", "#425968", "#647477"][(j * 7 + i * 3) % 4];
+              d.fillRect(x + 3, y + 3, 49, 45);
+            }
+          d.strokeStyle = "#202c36";
+          d.lineWidth = 35;
+          d.beginPath();
+          d.moveTo(110, 0);
+          d.lineTo(845, 820);
+          d.stroke();
+        } else if (kind === 1) {
+          d.translate(512, 410);
+          for (let r of [322, 304, 256, 178, 94]) {
+            d.beginPath();
+            d.arc(0, 0, r, 0, Math.PI * 2);
+            d.stroke();
+          }
+          for (let n = 0; n < 12; n++) {
+            d.rotate(Math.PI / 6);
+            d.fillStyle = "#b0dfdb";
+            d.fillRect(-13, 250, 26, 63);
+          }
+        } else if (kind === 2) {
+          for (let i = 0; i < 7; i++)
+            for (let j = 0; j < 6; j++) {
+              d.strokeRect(45 + i * 136, 48 + j * 121, 122, 106);
+              d.fillStyle = "#b0dfdb";
+              d.fillRect(79 + i * 136, 95 + j * 121, 56, 8);
+            }
+        } else {
+          d.lineWidth = 12;
+          d.beginPath();
+          for (let p of [
+            [150, 300],
+            [323, 128],
+            [723, 128],
+            [880, 300],
+            [516, 687],
+            [150, 300],
+            [880, 300],
+            [635, 300],
+            [516, 687],
+            [399, 300],
+            [323, 128],
+            [635, 300],
+            [723, 128],
+            [399, 300],
+          ])
+            d.lineTo(...p);
+          d.stroke();
+        }
+        return a;
+      }
+      ["plan", "door", "vault", "diamonds"].forEach((name, i) => (imgs[name] = drawing(i)));
+      window.__ASSETS_READY = Promise.all(
+        Object.entries({ Mono: "DejaVuSansMono", Display: "NotoSans-Bold" }).map(
+          async ([name, file]) => {
+            const font = new FontFace(name, "url(/system/" + file + ".ttf)");
+            document.fonts.add(await font.load());
+          },
+        ),
+      );
+      // ---------- Three.js WebGL Engine (Vault, corridor and plan) ----------
+      const glCanvas = document.getElementById("glCanvas");
+      const renderer = new THREE.WebGLRenderer({
+        canvas: glCanvas,
+        antialias: true,
+        preserveDrawingBuffer: true,
+      });
+      renderer.setSize(1920, 1080, false);
+      renderer.setPixelRatio(1);
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.15;
+
+      const scene = new THREE.Scene();
+      scene.background = new THREE.Color(0x07090d);
+      scene.fog = new THREE.FogExp2(0x07090d, 0.042);
+
+      const camera = new THREE.PerspectiveCamera(38, 1920 / 1080, 0.1, 160);
+
+      // =========================================================
+
+      // =========================================================
+      const satGroup = new THREE.Group();
+      scene.add(satGroup);
+      const satTexC = document.createElement("canvas");
+      satTexC.width = 2048;
+      satTexC.height = 2048; // Strict POT for WebGL1 mipmaps!
+      const sctx = satTexC.getContext("2d");
+      const satTex = new THREE.CanvasTexture(satTexC);
+      satTex.anisotropy = Math.min(16, renderer.capabilities.getMaxAnisotropy());
+      const satPlane = new THREE.Mesh(
+        new THREE.PlaneGeometry(32, 25.6),
+        new THREE.MeshBasicMaterial({ map: satTex }),
+      );
+      satPlane.rotation.x = -Math.PI / 2;
+      satGroup.add(satPlane);
+
+      function paintPlan(t) {
+        sctx.save();
+        sctx.filter = "saturate(0.35) contrast(1.22) brightness(0.46) hue-rotate(185deg)";
+        sctx.drawImage(imgs.plan, 0, 0, 2048, 2048);
+        sctx.restore();
+
+        const cx = 1024,
+          cy = 1024;
+        const rA = easeOut(invLerp(0.8, 1.6, t));
+        if (rA > 0.01) {
+          sctx.save();
+          sctx.globalAlpha = rA;
+          sctx.strokeStyle = "#34d399";
+          sctx.lineWidth = 3;
+          sctx.beginPath();
+          sctx.arc(cx, cy, 48, 0, Math.PI * 2);
+          sctx.stroke();
+          const pulse = (t * 0.9) % 1;
+          sctx.globalAlpha = (1 - pulse) * 0.7 * rA;
+          sctx.beginPath();
+          sctx.arc(cx, cy, 48 + pulse * 140, 0, Math.PI * 2);
+          sctx.stroke();
+          // Crosshairs
+          sctx.globalAlpha = rA * 0.45;
+          sctx.lineWidth = 2;
+          sctx.beginPath();
+          sctx.moveTo(cx - 220, cy);
+          sctx.lineTo(cx - 62, cy);
+          sctx.moveTo(cx + 62, cy);
+          sctx.lineTo(cx + 220, cy);
+          sctx.moveTo(cx, cy - 220);
+          sctx.lineTo(cx, cy - 62);
+          sctx.moveTo(cx, cy + 62);
+          sctx.lineTo(cx, cy + 220);
+          sctx.stroke();
+          sctx.restore();
+        }
+        satTex.needsUpdate = true;
+      }
+
+      // =========================================================
+      // SCENE B: 3D ARCHITECTURAL UNDERGROUND VAULT CUTAWAY + 4 SECURITY LAYERS
+      // =========================================================
+      const vaultGroup = new THREE.Group();
+      scene.add(vaultGroup);
+
+      // Concrete texture generator
+      function makeConcreteTex() {
+        const c = document.createElement("canvas");
+        c.width = 512;
+        c.height = 512;
+        const g = c.getContext("2d");
+        g.fillStyle = "#14181f";
+        g.fillRect(0, 0, 512, 512);
+        for (let i = 0; i < 9000; i++) {
+          const x = (i * 1973) % 512,
+            y = (i * 4219) % 512;
+          g.fillStyle = `rgba(255,255,255,${(i % 6) * 0.006})`;
+          g.fillRect(x, y, 2, 2);
+        }
+        g.strokeStyle = "rgba(255,255,255,0.06)";
+        g.lineWidth = 1;
+        for (let p = 0; p <= 512; p += 64) {
+          g.beginPath();
+          g.moveTo(p, 0);
+          g.lineTo(p, 512);
+          g.stroke();
+          g.beginPath();
+          g.moveTo(0, p);
+          g.lineTo(512, p);
+          g.stroke();
+        }
+        const tex = new THREE.CanvasTexture(c);
+        tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+        tex.repeat.set(4, 4);
+        return tex;
+      }
+      const concTex = makeConcreteTex();
+      const concMat = new THREE.MeshStandardMaterial({
+        map: concTex,
+        roughness: 0.72,
+        metalness: 0.18,
+      });
+      const steelMat = new THREE.MeshStandardMaterial({
+        color: 0x3b4554,
+        roughness: 0.28,
+        metalness: 0.88,
+      });
+      const darkSteelMat = new THREE.MeshStandardMaterial({
+        color: 0x1b212b,
+        roughness: 0.38,
+        metalness: 0.82,
+      });
+
+      // Lighting for 3D vault & corridor
+      const vAmb = new THREE.AmbientLight(0x1b2638, 0.48);
+      scene.add(vAmb);
+      const vSpot = new THREE.SpotLight(0xe2ecf8, 3.2, 34, Math.PI * 0.25, 0.72, 1.3);
+      vSpot.position.set(1.2, 10.5, 4.2);
+      vSpot.castShadow = true;
+      vSpot.shadow.mapSize.set(2048, 2048);
+      scene.add(vSpot);
+      scene.add(vSpot.target);
+
+      const redSensorLight = new THREE.PointLight(0xf43f5e, 0, 16);
+      redSensorLight.position.set(3.2, 3.8, -1.8);
+      scene.add(redSensorLight);
+      const cyanRadarLight = new THREE.PointLight(0x38bdf8, 0, 16);
+      cyanRadarLight.position.set(0.2, 1.8, 0.4);
+      scene.add(cyanRadarLight);
+      const greenMagLight = new THREE.PointLight(0x34d399, 0, 15);
+      greenMagLight.position.set(-3.1, 2.1, 1.4);
+      scene.add(greenMagLight);
+      const warmSpillLight = new THREE.PointLight(0xffb454, 0, 19);
+      warmSpillLight.position.set(0, 2.3, -4.6);
+      scene.add(warmSpillLight);
+      const corrRimLight = new THREE.PointLight(0x7dd3fc, 0, 10);
+      corrRimLight.position.set(-2.2, 2.6, 1.0);
+      scene.add(corrRimLight);
+
+      // Cutaway Floor + Back Wall + Left Wall (clean architectural diorama!)
+      const vFloor = new THREE.Mesh(
+        new THREE.BoxGeometry(10, 0.4, 8),
+        new THREE.MeshStandardMaterial({ map: concTex, roughness: 0.36, metalness: 0.42 }),
+      );
+      vFloor.position.set(0, -0.2, 0);
+      vFloor.receiveShadow = true;
+      vaultGroup.add(vFloor);
+
+      const vBack = new THREE.Mesh(new THREE.BoxGeometry(10, 4.8, 0.45), concMat);
+      vBack.position.set(0, 2.4, -3.8);
+      vBack.receiveShadow = true;
+      vBack.castShadow = true;
+      vaultGroup.add(vBack);
+
+      const vRight = new THREE.Mesh(new THREE.BoxGeometry(0.45, 4.8, 8), concMat);
+      vRight.position.set(4.8, 2.4, 0);
+      vRight.receiveShadow = true;
+      vRight.castShadow = true;
+      vaultGroup.add(vRight);
+
+      // Safety deposit boxes wall along back wall (brushed steel drawers + machined handles!)
+      const handleMat = new THREE.MeshStandardMaterial({
+        color: 0x94a3b8,
+        roughness: 0.2,
+        metalness: 0.95,
+      });
+      for (let row = 0; row < 5; row++) {
+        for (let col = 0; col < 8; col++) {
+          const bx = -3.1 + col * 0.94,
+            by = 0.55 + row * 0.62;
+          const box = new THREE.Mesh(
+            new THREE.BoxGeometry(0.86, 0.54, 0.35),
+            (row + col) % 3 === 0 ? steelMat : darkSteelMat,
+          );
+          box.position.set(bx, by, -3.45);
+          box.castShadow = true;
+          vaultGroup.add(box);
+          const hdl = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.04, 0.08), handleMat);
+          hdl.position.set(bx, by, -3.24);
+          vaultGroup.add(hdl);
+        }
+      }
+
+      // Massive Steel Vault Door on Left-Front Cutaway Side + Spinning 3D Combination Dial!
+      const doorFrame = new THREE.Mesh(new THREE.BoxGeometry(0.55, 4.2, 3.6), darkSteelMat);
+      doorFrame.position.set(-4.6, 2.1, 0.5);
+      doorFrame.castShadow = true;
+      vaultGroup.add(doorFrame);
+
+      const doorSlab = new THREE.Mesh(new THREE.BoxGeometry(0.42, 3.5, 2.7), steelMat);
+      doorSlab.position.set(-4.35, 1.85, 0.5);
+      doorSlab.castShadow = true;
+      vaultGroup.add(doorSlab);
+
+      // Heavy machined locking bolts along top & bottom of vault door
+      for (let b = 0; b < 5; b++) {
+        const bolt = new THREE.Mesh(new THREE.CylinderGeometry(0.065, 0.065, 0.28, 16), handleMat);
+        bolt.rotation.z = Math.PI / 2;
+        bolt.position.set(-4.16, 0.65 + b * 0.6, 1.72);
+        vaultGroup.add(bolt);
+      }
+
+      // Machined 3D Combination Lock Wheel + Outer Bezel Ring on face of vault door
+      const dialBezel = new THREE.Mesh(
+        new THREE.TorusGeometry(0.76, 0.035, 16, 64),
+        new THREE.MeshStandardMaterial({ color: 0x64748b, roughness: 0.25, metalness: 0.92 }),
+      );
+      dialBezel.rotation.y = Math.PI / 2;
+      dialBezel.position.set(-4.13, 1.95, 0.5);
+      vaultGroup.add(dialBezel);
+
+      const dialGroup = new THREE.Group();
+      dialGroup.position.set(-4.06, 1.95, 0.5);
+      const dialRing = new THREE.Mesh(
+        new THREE.TorusGeometry(0.55, 0.068, 20, 56),
+        new THREE.MeshStandardMaterial({ color: 0xdce2ec, roughness: 0.16, metalness: 0.96 }),
+      );
+      dialRing.rotation.y = Math.PI / 2;
+      dialGroup.add(dialRing);
+      for (let s = 0; s < 4; s++) {
+        const spoke = new THREE.Mesh(new THREE.CylinderGeometry(0.032, 0.032, 1.05, 12), handleMat);
+        spoke.rotation.x = s * (Math.PI / 4);
+        dialGroup.add(spoke);
+      }
+      const dialHub = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.16, 0.16, 0.24, 28),
+        new THREE.MeshStandardMaterial({ color: 0xeab308, roughness: 0.24, metalness: 0.9 }),
+      );
+      dialHub.rotation.z = Math.PI / 2;
+      dialGroup.add(dialHub);
+      vaultGroup.add(dialGroup);
+
+      // Layer 1: Ceiling Infrared Dome Housing + Volumetric Red Laser Fan
+      const irDome = new THREE.Mesh(new THREE.SphereGeometry(0.22, 16, 16), darkSteelMat);
+      irDome.position.set(4.1, 4.32, -3.1);
+      vaultGroup.add(irDome);
+      const irLed = new THREE.Mesh(
+        new THREE.SphereGeometry(0.08, 12, 12),
+        new THREE.MeshBasicMaterial({ color: 0xf43f5e }),
+      );
+      irLed.position.set(4.02, 4.18, -3.02);
+      vaultGroup.add(irLed);
+
+      const irPivot = new THREE.Group();
+      irPivot.position.set(4.1, 4.25, -3.1);
+      const irConeMat = new THREE.MeshBasicMaterial({
+        color: 0xf43f5e,
+        transparent: true,
+        opacity: 0.0,
+        side: THREE.DoubleSide,
+        depthWrite: false,
+        blending: THREE.AdditiveBlending,
+      });
+      const irCone = new THREE.Mesh(new THREE.ConeGeometry(2.6, 7.6, 36, 1, true), irConeMat);
+      irCone.position.set(0, -3.8, 0);
+      irPivot.add(irCone);
+      irPivot.rotation.set(0.52, 0, -0.58);
+      vaultGroup.add(irPivot);
+
+      // Layer 2: Doppler Radar Pulsing Cyan Concentric Rings on Vault Floor
+      const radarRings = [0, 1, 2].map(() => {
+        const mat = new THREE.MeshBasicMaterial({
+          color: 0x38bdf8,
+          transparent: true,
+          opacity: 0,
+          side: THREE.DoubleSide,
+          blending: THREE.AdditiveBlending,
+          depthWrite: false,
+        });
+        const m = new THREE.Mesh(new THREE.RingGeometry(0.45, 0.56, 64), mat);
+        m.rotation.x = -Math.PI / 2;
+        m.position.set(0.2, 0.04, 0.2);
+        vaultGroup.add(m);
+        return { m, mat };
+      });
+
+      // Layer 3: Magnetic Field Crisp Laser Core + Additive Glow Aura along Vault Door
+      const magBars = [];
+      for (let i = 0; i < 7; i++) {
+        const matCore = new THREE.MeshBasicMaterial({
+          color: 0xa7f3d0,
+          transparent: true,
+          opacity: 0,
+          blending: THREE.AdditiveBlending,
+          depthWrite: false,
+        });
+        const core = new THREE.Mesh(new THREE.BoxGeometry(0.025, 0.025, 2.82), matCore);
+        core.position.set(-4.1, 0.45 + i * 0.46, 0.5);
+        const matGlow = new THREE.MeshBasicMaterial({
+          color: 0x10b981,
+          transparent: true,
+          opacity: 0,
+          blending: THREE.AdditiveBlending,
+          depthWrite: false,
+        });
+        const glow = new THREE.Mesh(new THREE.BoxGeometry(0.04, 0.095, 2.84), matGlow);
+        glow.position.set(-4.11, 0.45 + i * 0.46, 0.5);
+        vaultGroup.add(core, glow);
+        magBars.push({ matCore, matGlow });
+      }
+
+      // =========================================================
+
+      // =========================================================
+      const corrGroup = new THREE.Group();
+      scene.add(corrGroup);
+
+      // Wet reflective dark concrete corridor floor
+      const cFloor = new THREE.Mesh(
+        new THREE.PlaneGeometry(10, 26),
+        new THREE.MeshStandardMaterial({ map: concTex, roughness: 0.16, metalness: 0.62 }),
+      );
+      cFloor.rotation.x = -Math.PI / 2;
+      cFloor.receiveShadow = true;
+      corrGroup.add(cFloor);
+
+      // Corridor walls, ceiling slab, recessed fluorescent strips & concrete ribs (deep dramatic POV tunnel!)
+      const corrCeil = new THREE.Mesh(new THREE.PlaneGeometry(6.6, 22), concMat);
+      corrCeil.rotation.x = Math.PI / 2;
+      corrCeil.position.set(0, 4.65, -1);
+      corrGroup.add(corrCeil);
+
+      const tubeMat = new THREE.MeshBasicMaterial({ color: 0xdbeafe });
+      for (let z = -5.2; z <= 5.2; z += 2.6) {
+        const leftP = new THREE.Mesh(new THREE.BoxGeometry(0.5, 4.6, 0.65), concMat);
+        leftP.position.set(-2.9, 2.3, z);
+        leftP.castShadow = true;
+        leftP.receiveShadow = true;
+        const rightP = leftP.clone();
+        rightP.position.x = 2.9;
+        const topB = new THREE.Mesh(new THREE.BoxGeometry(6.3, 0.48, 0.65), concMat);
+        topB.position.set(0, 4.42, z);
+        corrGroup.add(leftP, rightP, topB);
+        // Recessed dim overhead cold strip light between ribs
+        if (z > -5.0 && z < 4.0) {
+          const tube = new THREE.Mesh(new THREE.BoxGeometry(1.4, 0.05, 0.14), tubeMat);
+          tube.position.set(0, 4.58, z + 1.3);
+          corrGroup.add(tube);
+        }
+      }
+      const leftWall = new THREE.Mesh(new THREE.BoxGeometry(0.3, 4.8, 22), concMat);
+      leftWall.position.set(-3.2, 2.4, -1);
+      leftWall.receiveShadow = true;
+      const rightWall = leftWall.clone();
+      rightWall.position.x = 3.2;
+      corrGroup.add(leftWall, rightWall);
+
+      // Wall-mounted disarmed security keypad box on left bulkhead (green bypass LED!)
+      const keypad = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.42, 0.28), darkSteelMat);
+      keypad.position.set(-2.62, 1.55, -2.55);
+      const kpLed = new THREE.Mesh(
+        new THREE.BoxGeometry(0.06, 0.06, 0.06),
+        new THREE.MeshBasicMaterial({ color: 0x34d399 }),
+      );
+      kpLed.position.set(-2.54, 1.66, -2.55);
+      const kpGlow = new THREE.PointLight(0x34d399, 0, 4.5);
+      kpGlow.position.set(-2.35, 1.66, -2.55);
+      corrGroup.add(keypad, kpLed, kpGlow);
+
+      // Back vault bulkhead with GIANT AJAR STEEL VAULT DOOR spilling warm golden vault light!
+      const backL = new THREE.Mesh(new THREE.BoxGeometry(2.1, 4.8, 0.6), darkSteelMat);
+      backL.position.set(-2.25, 2.4, -5.5);
+      const backR = backL.clone();
+      backR.position.x = 2.25;
+      const backTop = new THREE.Mesh(new THREE.BoxGeometry(2.6, 1.4, 0.6), darkSteelMat);
+      backTop.position.set(0, 4.1, -5.5);
+      corrGroup.add(backL, backR, backTop);
+
+      // Real 3D Inner Vault Room visible through the open doorway (deposit boxes bathed in warm tungsten!)
+      const innerBack = new THREE.Mesh(new THREE.BoxGeometry(6.8, 4.6, 0.4), concMat);
+      innerBack.position.set(0, 2.3, -10.2);
+      const innerFloor = new THREE.Mesh(
+        new THREE.PlaneGeometry(7.0, 6.0),
+        new THREE.MeshStandardMaterial({ map: concTex, roughness: 0.22, metalness: 0.55 }),
+      );
+      innerFloor.rotation.x = -Math.PI / 2;
+      innerFloor.position.set(0, 0.01, -8.0);
+      corrGroup.add(innerBack, innerFloor);
+      for (let r = 0; r < 5; r++) {
+        for (let c = 0; c < 6; c++) {
+          const ib = new THREE.Mesh(
+            new THREE.BoxGeometry(0.84, 0.52, 0.35),
+            (r + c) % 2 === 0 ? steelMat : darkSteelMat,
+          );
+          ib.position.set(-2.25 + c * 0.9, 0.52 + r * 0.6, -9.85);
+          corrGroup.add(ib);
+          const ih = new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.035, 0.08), handleMat);
+          ih.position.set(-2.25 + c * 0.9, 0.52 + r * 0.6, -9.65);
+          corrGroup.add(ih);
+        }
+      }
+      const innerVaultLight = new THREE.PointLight(0xffb85c, 0, 14);
+      innerVaultLight.position.set(0, 3.2, -7.8);
+      corrGroup.add(innerVaultLight);
+
+      // Heavy ajar steel vault door swung open 48 deg + visible thick steel locking bolts along its edge!
+      const ajarDoorGroup = new THREE.Group();
+      ajarDoorGroup.position.set(1.22, 1.7, -5.2);
+      ajarDoorGroup.rotation.y = -0.88;
+      const ajarDoor = new THREE.Mesh(new THREE.BoxGeometry(2.35, 3.35, 0.42), steelMat);
+      ajarDoor.position.set(1.0, 0, 0);
+      ajarDoor.castShadow = true;
+      ajarDoorGroup.add(ajarDoor);
+      // Steel locking bolts gleaming along the thick open door edge
+      for (let b = 0; b < 5; b++) {
+        const bolt = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.36, 16), handleMat);
+        bolt.rotation.z = Math.PI / 2;
+        bolt.position.set(2.22, -1.2 + b * 0.6, 0);
+        ajarDoorGroup.add(bolt);
+      }
+      // Inner mechanism wheel on open vault door face
+      const ajarWheel = new THREE.Mesh(new THREE.TorusGeometry(0.46, 0.05, 16, 40), handleMat);
+      ajarWheel.position.set(1.15, 0.05, 0.26);
+      ajarDoorGroup.add(ajarWheel);
+      corrGroup.add(ajarDoorGroup);
+
+      // Handheld First-Person Tactical Flashlight attached to POV camera!
+      const povFlashlight = new THREE.SpotLight(0xfff4e0, 0, 22, Math.PI * 0.19, 0.72, 1.4);
+      povFlashlight.castShadow = true;
+      scene.add(povFlashlight);
+      scene.add(povFlashlight.target);
+
+      // Soft feathered warm floor light spill + atmospheric mist (NO hard circular cone edge!)
+      function makeSoftGlowTex() {
+        const c = document.createElement("canvas");
+        c.width = 512;
+        c.height = 512;
+        const g = c.getContext("2d");
+        const grad = g.createRadialGradient(256, 40, 10, 256, 210, 250);
+        grad.addColorStop(0, "rgba(255, 205, 120, 0.72)");
+        grad.addColorStop(0.45, "rgba(255, 178, 82, 0.24)");
+        grad.addColorStop(1, "rgba(255, 160, 60, 0.0)");
+        g.fillStyle = grad;
+        g.fillRect(0, 0, 512, 512);
+        return new THREE.CanvasTexture(c);
+      }
+      const glowTex = makeSoftGlowTex();
+      const floorSpill = new THREE.Mesh(
+        new THREE.PlaneGeometry(5.6, 8.8),
+        new THREE.MeshBasicMaterial({
+          map: glowTex,
+          transparent: true,
+          opacity: 0.62,
+          depthWrite: false,
+          blending: THREE.AdditiveBlending,
+        }),
+      );
+      floorSpill.rotation.x = -Math.PI / 2;
+      floorSpill.position.set(0, 0.02, -1.9);
+      corrGroup.add(floorSpill);
+
+      // Subtle vertical volumetric haze cards through doorway
+      for (let k = 0; k < 3; k++) {
+        const mist = new THREE.Mesh(
+          new THREE.PlaneGeometry(4.4 + k * 0.9, 4.2),
+          new THREE.MeshBasicMaterial({
+            map: glowTex,
+            transparent: true,
+            opacity: 0.13 - k * 0.03,
+            side: THREE.DoubleSide,
+            depthWrite: false,
+            blending: THREE.AdditiveBlending,
+          }),
+        );
+        mist.position.set(0, 2.0, -4.6 + k * 1.15);
+        corrGroup.add(mist);
+      }
+
+      // Atmospheric dust motes in corridor
+      const dPos = new Float32Array(260 * 3);
+      for (let i = 0; i < 260; i++) {
+        dPos[i * 3] = ((Math.sin(i * 12.9898) * 43758.5453) % 1) * 5.2;
+        dPos[i * 3 + 1] = Math.abs((Math.sin(i * 78.233) * 43758.5453) % 1) * 3.8 + 0.2;
+        dPos[i * 3 + 2] = ((Math.sin(i * 39.425) * 43758.5453) % 1) * 9.0 - 2.0;
+      }
+      const dGeo = new THREE.BufferGeometry();
+      dGeo.setAttribute("position", new THREE.BufferAttribute(dPos, 3));
+      const corrDust = new THREE.Points(
+        dGeo,
+        new THREE.PointsMaterial({ color: 0xffdfad, size: 0.038, transparent: true, opacity: 0.45 }),
+      );
+      corrGroup.add(corrDust);
+
+      // =========================================================
+
+      // =========================================================
+      const fxCanvas = document.getElementById("fxCanvas");
+      const fctx = fxCanvas.getContext("2d");
+
+      function worldToScreen(v3) {
+        const p = v3.clone().project(camera);
+        return [(p.x * 0.5 + 0.5) * 1920, (-p.y * 0.5 + 0.5) * 1080];
+      }
+
+      function drawTornCard(img, x, y, w, h, rotDeg, tapeText, alpha, isSilhouette = false) {
+        if (alpha <= 0.01) return;
+        fctx.save();
+        fctx.globalAlpha = alpha;
+        fctx.translate(x, y);
+        fctx.rotate((rotDeg * Math.PI) / 180);
+
+        // Realistic torn paper outline with soft shadow
+        const pad = 16;
+        const bw = w + pad * 2,
+          bh = h + pad * 2;
+        fctx.shadowColor = "rgba(0,0,0,0.78)";
+        fctx.shadowBlur = 32;
+        fctx.shadowOffsetY = 14;
+        fctx.fillStyle = "#ece9e1";
+        fctx.beginPath();
+        fctx.moveTo(-bw / 2, -bh / 2);
+        for (let i = 0; i <= 14; i++)
+          fctx.lineTo(-bw / 2 + (bw / 14) * i, -bh / 2 + Math.sin(i * 3.7) * 3.5);
+        for (let i = 0; i <= 14; i++)
+          fctx.lineTo(bw / 2 + Math.cos(i * 4.3) * 3.5, -bh / 2 + (bh / 14) * i);
+        for (let i = 14; i >= 0; i--)
+          fctx.lineTo(-bw / 2 + (bw / 14) * i, bh / 2 + Math.sin(i * 5.1) * 3.5);
+        for (let i = 14; i >= 0; i--)
+          fctx.lineTo(-bw / 2 + Math.cos(i * 2.9) * 3.5, -bh / 2 + (bh / 14) * i);
+        fctx.closePath();
+        fctx.fill();
+        fctx.shadowBlur = 0;
+        fctx.shadowOffsetY = 0;
+
+        // Photo inside torn border
+        fctx.save();
+        fctx.beginPath();
+        fctx.rect(-w / 2, -h / 2, w, h);
+        fctx.clip();
+        if (isSilhouette) {
+          // Eerie dark dossier subject silhouette (zero fake mugshot!)
+          const bg = fctx.createLinearGradient(0, -h / 2, 0, h / 2);
+          bg.addColorStop(0, "#1c222d");
+          bg.addColorStop(1, "#0b0e14");
+          fctx.fillStyle = bg;
+          fctx.fillRect(-w / 2, -h / 2, w, h);
+          // Height chart horizontal lines + cm ticks in background
+          fctx.strokeStyle = "rgba(255,255,255,0.11)";
+          fctx.lineWidth = 1.5;
+          let cm = 190;
+          for (let gy = -h / 2 + 46; gy < h / 2 - 20; gy += 42) {
+            fctx.beginPath();
+            fctx.moveTo(-w / 2, gy);
+            fctx.lineTo(w / 2, gy);
+            fctx.stroke();
+            fctx.fillStyle = "rgba(255,255,255,0.22)";
+            fctx.font = "600 11px Mono";
+            fctx.textAlign = "right";
+            fctx.fillText(cm + "cm", w / 2 - 10, gy - 5);
+            cm -= 10;
+          }
+          fctx.fillStyle = "rgba(255,255,255,0.34)";
+          fctx.font = "700 12px Mono";
+          fctx.textAlign = "left";
+          fctx.fillText("FILE #03-ANT-2003", -w / 2 + 14, -h / 2 + 24);
+          // Dark hooded/suit silhouette
+          fctx.fillStyle = "#06080c";
+          fctx.beginPath();
+          fctx.arc(0, -h * 0.14, w * 0.18, 0, Math.PI * 2);
+          fctx.fill();
+          fctx.beginPath();
+          fctx.ellipse(0, h * 0.36, w * 0.36, h * 0.34, 0, Math.PI, 0);
+          fctx.fill();
+          // Subtle red dossier box over eyes
+          fctx.fillStyle = "#e11d48";
+          fctx.fillRect(-w * 0.24, -h * 0.18, w * 0.48, 24);
+          fctx.fillStyle = "#ffffff";
+          fctx.font = "800 13px Mono";
+          fctx.textAlign = "center";
+          fctx.fillText("SUBJECT #01 · STUDY", 0, -h * 0.18 + 16);
+        } else if (img) {
+          const sc = Math.max(w / img.width, h / img.height);
+          const dw = img.width * sc,
+            dh = img.height * sc;
+          fctx.filter = "contrast(1.12) saturate(0.75)";
+          fctx.drawImage(img, -dw / 2, -dh / 2, dw, dh);
+          fctx.filter = "none";
+        }
+        fctx.restore();
+
+        if (tapeText) {
+          fctx.font = "700 28px Mono";
+          const tw = fctx.measureText(tapeText).width + 52;
+          const th = 50;
+          const ty = h / 2 + 2;
+          fctx.save();
+          fctx.rotate(-0.025);
+          fctx.shadowColor = "rgba(0,0,0,0.45)";
+          fctx.shadowBlur = 12;
+          fctx.shadowOffsetY = 4;
+          fctx.fillStyle = "#d9e368";
+          fctx.beginPath();
+          fctx.moveTo(-tw / 2 + 6, ty - th / 2);
+          fctx.lineTo(tw / 2 - 4, ty - th / 2 + 2);
+          fctx.lineTo(tw / 2 + 3, ty + th / 2 - 1);
+          fctx.lineTo(-tw / 2 - 5, ty + th / 2 - 2);
+          fctx.closePath();
+          fctx.fill();
+          fctx.shadowBlur = 0;
+          fctx.fillStyle = "#111317";
+          fctx.textAlign = "center";
+          fctx.textBaseline = "middle";
+          fctx.fillText(tapeText, 0, ty + 1);
+          fctx.restore();
+        }
+        fctx.restore();
+      }
+
+      function drawOtmNodeIcon(x, y, kind, label, sub, alpha) {
+        if (alpha <= 0.01) return;
+        fctx.save();
+        fctx.globalAlpha = alpha;
+        fctx.translate(x, y);
+        fctx.save();
+        fctx.scale(1.38, 1.38);
+        fctx.strokeStyle = "#f8fafc";
+        fctx.fillStyle = "#f8fafc";
+        fctx.lineWidth = 2.4;
+        fctx.shadowColor = "rgba(255,255,255,0.45)";
+        fctx.shadowBlur = 16;
+        if (kind === "spray") {
+          fctx.strokeRect(-18, -14, 36, 54);
+          fctx.strokeRect(-9, -28, 18, 14);
+          fctx.beginPath();
+          fctx.moveTo(14, -22);
+          fctx.lineTo(32, -32);
+          fctx.moveTo(16, -20);
+          fctx.lineTo(36, -20);
+          fctx.moveTo(14, -18);
+          fctx.lineTo(32, -8);
+          fctx.stroke();
+        } else if (kind === "tape") {
+          // Roll of black tape + crossed beam
+          fctx.beginPath();
+          fctx.arc(0, 6, 28, 0, Math.PI * 2);
+          fctx.stroke();
+          fctx.beginPath();
+          fctx.arc(0, 6, 12, 0, Math.PI * 2);
+          fctx.stroke();
+          fctx.beginPath();
+          fctx.moveTo(18, 28);
+          fctx.lineTo(44, 28);
+          fctx.stroke();
+        } else if (kind === "key") {
+          // Stolen vault key
+          fctx.beginPath();
+          fctx.arc(-18, 4, 16, 0, Math.PI * 2);
+          fctx.stroke();
+          fctx.beginPath();
+          fctx.moveTo(-2, 4);
+          fctx.lineTo(36, 4);
+          fctx.moveTo(22, 4);
+          fctx.lineTo(22, 18);
+          fctx.moveTo(32, 4);
+          fctx.lineTo(32, 15);
+          fctx.stroke();
+        }
+        fctx.restore();
+        fctx.font = "700 24px Mono";
+        fctx.textAlign = "center";
+        fctx.fillStyle = "#f8fafc";
+        fctx.fillText(label, 0, 96);
+        fctx.font = "500 17px Mono";
+        fctx.fillStyle = "rgba(148,163,184,0.92)";
+        fctx.fillText(sub, 0, 124);
+        // Subtle emerald DOCUMENTED pill
+        fctx.fillStyle = "rgba(16, 185, 129, 0.14)";
+        fctx.strokeStyle = "rgba(52, 211, 153, 0.52)";
+        fctx.lineWidth = 1.2;
+        fctx.fillRect(-58, 142, 116, 26);
+        fctx.strokeRect(-58, 142, 116, 26);
+        fctx.fillStyle = "#34d399";
+        fctx.font = "700 12px Mono";
+        fctx.fillText("● DOCUMENTED", 0, 159);
+        fctx.restore();
+      }
+
+      // DOM refs
+      const absTag = document.getElementById("absTag");
+      const pillWrap = document.getElementById("pillWrap");
+      const otmPill = document.getElementById("otmPill");
+      const tagsLayer = document.getElementById("tagsLayer");
+      const statWrap = document.getElementById("statWrap");
+      const fsBig = document.getElementById("fsBig");
+
+      window.renderAtTime = function (t) {
+        fctx.clearRect(0, 0, 1920, 1080);
+        tagsLayer.innerHTML = "";
+        pillWrap.style.opacity = 0;
+        statWrap.style.opacity = 0;
+        absTag.style.opacity = 0;
+        satGroup.visible = false;
+        vaultGroup.visible = false;
+        corrGroup.visible = false;
+        glCanvas.style.display = "block";
+        redSensorLight.intensity = 0;
+        cyanRadarLight.intensity = 0;
+        greenMagLight.intensity = 0;
+        warmSpillLight.intensity = 0;
+        corrRimLight.intensity = 0;
+        povFlashlight.intensity = 0;
+        innerVaultLight.intensity = 0;
+        kpGlow.intensity = 0;
+        vAmb.intensity = 0.48;
+        vSpot.intensity = 3.2;
+        camera.fov = 38;
+        camera.rotation.z = 0;
+        camera.updateProjectionMatrix();
+
+        // =========================================================================
+
+        // =========================================================================
+        if (t < 3.6) {
+          const p = invLerp(0, 3.6, t);
+          satGroup.visible = true;
+          scene.background.setHex(0x06090e);
+          scene.fog.density = 0.022;
+          paintPlan(t);
+
+          camera.position.set(
+            lerp(-1.2, 0.0, easeInOut(p)),
+            lerp(14.5, 4.8, easeInOut(p)),
+            lerp(8.5, 3.2, easeInOut(p)),
+          );
+          camera.lookAt(0, 0, 0);
+          renderer.render(scene, camera);
+
+          const [sx, sy] = worldToScreen(new THREE.Vector3(0, 0, 0));
+          const a = easeOut(invLerp(0.85, 1.45, t));
+          if (a > 0.01) {
+            tagsLayer.innerHTML = `<div class="v-tag green" style="left:${sx.toFixed(1)}px;top:${(sy - 32).toFixed(1)}px;opacity:${a.toFixed(3)}">ARCHIVE VAULT  /  SCHEMATIC</div>`;
+          }
+        }
+
+        // =========================================================================
+
+        // =========================================================================
+        else if (t < 5.3) {
+          glCanvas.style.display = "none";
+          const p = invLerp(3.6, 5.3, t);
+          absTag.style.opacity = 1;
+          pillWrap.style.opacity = easeOut(invLerp(3.6, 3.92, t));
+          otmPill.textContent = "Eight digits.";
+          otmPill.style.transform = `rotateY(${lerp(-6, 4, p)}deg) rotateZ(${lerp(-1.2, 0.8, p)}deg) scale(${lerp(0.94, 1.04, p)})`;
+        }
+
+        // =========================================================================
+        // CUT 2 (5.30s - 12.15s): REAL THREE.JS 3D VAULT CUTAWAY + 4 SECURITY LAYERS
+        // 5.44s Infrared | 7.02s Doppler | 8.21s Magnetic | 9.55s 100M Combinations
+        // =========================================================================
+        else if (t < 12.15) {
+          vaultGroup.visible = true;
+          scene.background.setHex(0x06080c);
+          scene.fog.density = 0.044;
+          vAmb.intensity = 0.44;
+          vSpot.intensity = 3.0;
+          absTag.style.opacity = 1;
+
+          const irA = easeOut(invLerp(5.4, 5.9, t));
+          const radA = easeOut(invLerp(6.95, 7.4, t));
+          const magA = easeOut(invLerp(8.15, 8.65, t));
+          const dialP = invLerp(9.35, 12.15, t);
+
+          // Animate 4 physical 3D security layers!
+          irConeMat.opacity = irA * 0.34;
+          irPivot.rotation.z = -0.58 + Math.sin(t * 2.2) * 0.28;
+          redSensorLight.intensity = irA * 4.2;
+
+          cyanRadarLight.intensity = radA * 3.4;
+          radarRings.forEach((r, idx) => {
+            const ph = (t * 0.85 + idx * 0.33) % 1;
+            r.m.scale.setScalar(0.6 + ph * 6.5);
+            r.mat.opacity = radA * (1 - ph) * 0.82;
+          });
+
+          greenMagLight.intensity = magA * 3.6;
+          magBars.forEach(({ matCore, matGlow }, idx) => {
+            const pulse = 0.55 + 0.45 * Math.sin(t * 6 + idx);
+            matCore.opacity = magA * pulse * 0.95;
+            matGlow.opacity = magA * pulse * 0.42;
+          });
+
+          dialGroup.rotation.x = t * (dialP > 0 ? 5.5 : 0.6);
+
+          // Camera sweeps smoothly across cutaway -> pushes in tight on spinning 3D combination dial!
+          const p = invLerp(5.3, 12.15, t);
+          if (t < 9.35) {
+            const q = easeInOut(invLerp(5.3, 9.35, t));
+            camera.position.set(lerp(5.2, -1.8, q), lerp(6.8, 4.4, q), lerp(8.8, 7.4, q));
+            camera.lookAt(lerp(0.2, -1.5, q), 1.9, lerp(-0.6, 0.2, q));
+          } else {
+            const q = easeInOut(invLerp(9.35, 11.4, t));
+            camera.position.set(lerp(-1.8, -1.2, q), lerp(4.4, 2.25, q), lerp(7.4, 3.0, q));
+            camera.lookAt(lerp(-1.5, -4.08, q), lerp(1.9, 1.95, q), lerp(0.2, 0.5, q));
+          }
+          renderer.render(scene, camera);
+
+          const tags = [];
+          if (irA > 0.1 && t < 9.6) {
+            const [x, y] = worldToScreen(new THREE.Vector3(2.8, 3.6, -2.0));
+            tags.push(
+              `<div class="v-tag red" style="left:${x}px;top:${y}px;opacity:${irA}">01 · INFRARED HEAT SENSORS</div>`,
+            );
+          }
+          if (radA > 0.1 && t < 9.6) {
+            const [x, y] = worldToScreen(new THREE.Vector3(0.5, 0.8, 0.8));
+            tags.push(
+              `<div class="v-tag cyan" style="left:${x}px;top:${y}px;opacity:${radA}">02 · DOPPLER RADAR</div>`,
+            );
+          }
+          if (magA > 0.1 && t < 9.6) {
+            const [x, y] = worldToScreen(new THREE.Vector3(-4.1, 3.5, 0.5));
+            tags.push(
+              `<div class="v-tag green" style="left:${x}px;top:${y}px;opacity:${magA}">03 · MAGNETIC FIELD</div>`,
+            );
+          }
+          if (t >= 9.65) {
+            const cA = easeOut(invLerp(9.65, 10.1, t));
+            const cnt = Math.floor(easeOut(invLerp(9.7, 11.5, t)) * 100000000);
+            const [x, y] = worldToScreen(new THREE.Vector3(-4.08, 2.85, 0.5));
+            tags.push(
+              `<div class="v-tag amber" style="left:${x}px;top:${y}px;opacity:${cA}">04 · ${cnt.toLocaleString("en-US")} COMBINATIONS</div>`,
+            );
+          }
+          tagsLayer.innerHTML = tags.join("");
+        }
+
+        // =========================================================================
+
+        // =========================================================================
+        else if (t < 17.85) {
+          glCanvas.style.display = "none";
+          const p = invLerp(12.15, 17.85, t);
+
+          fctx.fillStyle = "#08090b";
+          fctx.fillRect(0, 0, 1920, 1080);
+          // Subtle felt speckles
+          fctx.fillStyle = "rgba(255,255,255,0.025)";
+          for (let i = 0; i < 600; i++) fctx.fillRect((i * 1973) % 1920, (i * 4219) % 1080, 2, 2);
+
+          const driftX = lerp(-24, 24, p);
+          const driftY = lerp(12, -12, p);
+
+          const c1A = easeOut(invLerp(12.2, 12.65, t));
+          drawTornCard(imgs.door, 430 + driftX, 460 + driftY, 460, 520, -4.5, "DOOR PLAN", c1A, false);
+
+          // Card 2: Steel Vault Door + Diamonds stacked on right
+          const c2A = easeOut(invLerp(13.1, 13.55, t));
+          drawTornCard(
+            imgs.vault,
+            1480 + driftX * 0.8,
+            370 - driftY,
+            430,
+            340,
+            3.8,
+            "DEPOSIT BOXES",
+            c2A,
+            false,
+          );
+          const c3A = easeOut(invLerp(13.7, 14.15, t));
+          drawTornCard(
+            imgs.diamonds,
+            1450 + driftX * 1.1,
+            770 - driftY,
+            410,
+            260,
+            -2.5,
+            "CONTENTS",
+            c3A,
+            false,
+          );
+
+          const subA = easeOut(invLerp(15.2, 15.65, t));
+          const subSc = lerp(1.12, 1.0, subA);
+          fctx.save();
+          fctx.translate(960, 540);
+          fctx.scale(subSc, subSc);
+          fctx.translate(-960, -540);
+          drawTornCard(null, 960 + driftX * 0.4, 535, 420, 540, 1.2, "THE KEEPER", subA, true);
+          fctx.restore();
+        }
+
+        // =========================================================================
+        // CUT 4 (17.85s - 20.55s): FIRST-PERSON POV WALKING INTO THE OPEN VAULT
+        // "...walked straight through every single layer."
+        // =========================================================================
+        else if (t < 20.55) {
+          corrGroup.visible = true;
+          scene.background.setHex(0x030508);
+          scene.fog.density = 0.068;
+          warmSpillLight.intensity = 5.2;
+          innerVaultLight.intensity = 6.4;
+          kpGlow.intensity = 1.8;
+          vSpot.intensity = 0.35;
+          vAmb.intensity = 0.2;
+          povFlashlight.intensity = 4.6;
+
+          const p = invLerp(17.85, 20.55, t);
+          // Immersive 46deg First-Person lens walking steadily from z=+2.2 straight to the vault doorway threshold (z=-4.4)!
+          camera.fov = 46;
+          camera.updateProjectionMatrix();
+
+          const stridePhase = (t - 17.85) * (Math.PI / 0.56); // Synced to footsteps (~0.56s/step)!
+          const bobY = Math.abs(Math.sin(stridePhase)) * 0.068;
+          const swayX = Math.sin(stridePhase) * 0.055;
+          const walkZ = lerp(2.4, -4.35, p);
+
+          camera.position.set(swayX, 1.66 + bobY, walkZ);
+          // Subtle natural gaze: glances briefly toward disarmed left keypad -> sweeps across gleaming open vault bolts -> enters glowing inner vault!
+          const lookX = Math.sin(p * Math.PI * 1.4) * 0.42 * (1 - p * 0.65);
+          const lookY = 1.62 + Math.cos(stridePhase * 2) * 0.025;
+          camera.lookAt(lookX, lookY, -9.5);
+          camera.rotation.z = Math.sin(stridePhase) * 0.014; // Subtle natural footstep head roll
+
+          // Right-hand tactical flashlight sweeping slightly ahead of gaze across concrete walls & open steel vault door!
+          povFlashlight.position.set(
+            camera.position.x + 0.32,
+            camera.position.y - 0.24,
+            camera.position.z - 0.15,
+          );
+          const sweepX = lerp(-0.85, 1.05, easeInOut(p)) + Math.sin(t * 2.1) * 0.18;
+          povFlashlight.target.position.set(sweepX, 1.55 + bobY * 0.5, walkZ - 5.2);
+          povFlashlight.target.updateMatrixWorld();
+
+          corrDust.position.y = Math.sin(t * 0.9) * 0.09;
+          renderer.render(scene, camera);
+        }
+
+        // =========================================================================
+
+        // =========================================================================
+        else if (t < 26.45) {
+          glCanvas.style.display = "none";
+          absTag.style.opacity = 1;
+          fctx.fillStyle = "#0a0c0f";
+          fctx.fillRect(0, 0, 1920, 1080);
+
+          const yMid = 520;
+
+          const n0A = easeOut(invLerp(20.6, 21.05, t));
+          if (n0A > 0.01) {
+            fctx.save();
+            fctx.globalAlpha = n0A;
+            const nx = 300,
+              nw = 176,
+              nh = 224;
+            fctx.fillStyle = "#12161f";
+            fctx.fillRect(nx - nw / 2, yMid - nh / 2, nw, nh);
+            // Silhouette inside blue-framed card
+            fctx.fillStyle = "#07090d";
+            fctx.beginPath();
+            fctx.arc(nx, yMid - 28, 34, 0, Math.PI * 2);
+            fctx.fill();
+            fctx.beginPath();
+            fctx.ellipse(nx, yMid + 72, 62, 58, 0, Math.PI, 0);
+            fctx.fill();
+            fctx.strokeStyle = "#4f6ef7";
+            fctx.lineWidth = 3.5;
+            fctx.strokeRect(nx - nw / 2, yMid - nh / 2, nw, nh);
+
+            fctx.fillStyle = "#4f6ef7";
+            fctx.fillRect(nx - nw / 2, yMid + nh / 2 + 12, nw, 32);
+            fctx.fillStyle = "#ffffff";
+            fctx.font = "700 15px Mono";
+            fctx.textAlign = "center";
+            fctx.fillText("Keeper", nx, yMid + nh / 2 + 33);
+            fctx.restore();
+          }
+
+          // Ultra-thin crisp white connector lines drawing sequentially right!
+          const drawLine = (x1, x2, p) => {
+            if (p <= 0.01) return;
+            fctx.save();
+            fctx.strokeStyle = "rgba(241,245,249,0.78)";
+            fctx.lineWidth = 2;
+            fctx.beginPath();
+            fctx.moveTo(x1, yMid);
+            fctx.lineTo(lerp(x1, x2, p), yMid);
+            fctx.stroke();
+            fctx.restore();
+          };
+
+          drawLine(410, 680, easeOut(invLerp(21.65, 22.15, t)));
+          drawOtmNodeIcon(760, yMid, "spray", "HAIRSPRAY", "Item 01", easeOut(invLerp(21.9, 22.4, t)));
+
+          drawLine(845, 1110, easeOut(invLerp(23.45, 23.9, t)));
+          drawOtmNodeIcon(
+            1190,
+            yMid,
+            "tape",
+            "BLACK TAPE",
+            "Item 02",
+            easeOut(invLerp(23.7, 24.15, t)),
+          );
+
+          drawLine(1275, 1540, easeOut(invLerp(24.75, 25.15, t)));
+          drawOtmNodeIcon(1620, yMid, "key", "BRASS KEY", "Item 03", easeOut(invLerp(24.95, 25.4, t)));
+
+          // Top subtle header
+          const hA = easeOut(invLerp(20.65, 21.1, t));
+          fctx.save();
+          fctx.globalAlpha = hA * 0.88;
+          fctx.font = "700 24px Mono";
+          fctx.fillStyle = "#f8fafc";
+          fctx.textAlign = "center";
+          fctx.fillText("THREE DETAILS IN THE FILE", 960, 162);
+          fctx.restore();
+        }
+
+        // =========================================================================
+
+        // =========================================================================
+        else if (t < 30.4) {
+          glCanvas.style.display = "none";
+          const p = invLerp(26.45, 30.4, t);
+
+          const bg = fctx.createRadialGradient(960, 540, 100, 960, 540, 1180);
+          bg.addColorStop(0, "#081c3e");
+          bg.addColorStop(1, "#020814");
+          fctx.fillStyle = bg;
+          fctx.fillRect(0, 0, 1920, 1080);
+
+          // Subtle architectural blueprint grid across full frame
+          fctx.strokeStyle = "rgba(56, 189, 248, 0.065)";
+          fctx.lineWidth = 1;
+          for (let gx = 0; gx <= 1920; gx += 120) {
+            fctx.beginPath();
+            fctx.moveTo(gx, 0);
+            fctx.lineTo(gx, 1080);
+            fctx.stroke();
+          }
+          for (let gy = 0; gy <= 1080; gy += 120) {
+            fctx.beginPath();
+            fctx.moveTo(0, gy);
+            fctx.lineTo(1920, gy);
+            fctx.stroke();
+          }
+
+          // Minimal geometric boxes & glowing emerald vertex dots
+          fctx.strokeStyle = "rgba(56, 189, 248, 0.24)";
+          fctx.lineWidth = 1.6;
+          const boxes = [
+            [140, 140, 380, 190],
+            [1320, 120, 460, 220],
+            [200, 680, 480, 230],
+            [1360, 690, 400, 210],
+          ];
+          boxes.forEach(([bx, by, bw, bh], i) => {
+            fctx.strokeRect(bx + Math.sin(p * 2 + i) * 14, by, bw, bh);
+          });
+          fctx.strokeStyle = "rgba(52, 211, 153, 0.65)";
+          fctx.lineWidth = 2.2;
+          fctx.beginPath();
+          fctx.moveTo(200 + Math.sin(p * 2 + 2) * 14, 680);
+          fctx.lineTo(680 + Math.sin(p * 2 + 2) * 14, 680);
+          fctx.lineTo(680 + Math.sin(p * 2 + 2) * 14, 910);
+          fctx.stroke();
+          fctx.beginPath();
+          fctx.moveTo(1320 + Math.sin(p * 2 + 1) * 14, 340);
+          fctx.lineTo(1320 + Math.sin(p * 2 + 1) * 14, 120);
+          fctx.lineTo(1780 + Math.sin(p * 2 + 1) * 14, 120);
+          fctx.stroke();
+
+          const dots = [
+            [320, 220],
+            [1460, 210],
+            [510, 790],
+            [1520, 760],
+            [960, 180],
+            [1210, 840],
+            [710, 270],
+            [1620, 340],
+          ];
+          dots.forEach(([dx, dy], i) => {
+            fctx.save();
+            fctx.fillStyle = "#34d399";
+            fctx.shadowColor = "#34d399";
+            fctx.shadowBlur = 24;
+            fctx.beginPath();
+            fctx.arc(dx + Math.cos(p * 3 + i) * 8, dy, 5.5, 0, Math.PI * 2);
+            fctx.fill();
+            fctx.restore();
+          });
+
+          statWrap.style.opacity = easeOut(invLerp(26.55, 27.15, t));
+          const val = Math.floor(easeOut(invLerp(26.65, 28.8, t)) * 100000000);
+          fsBig.textContent = val.toLocaleString("en-US");
+        }
+
+        // =========================================================================
+
+        // =========================================================================
+        else {
+          glCanvas.style.display = "none";
+          const p = invLerp(30.4, 33.6, t);
+          absTag.style.opacity = 1;
+          pillWrap.style.opacity = easeOut(invLerp(30.45, 30.85, t));
+          otmPill.textContent = "One correct sequence.";
+          otmPill.style.transform = `rotateY(${lerp(5, -3, p)}deg) rotateZ(${lerp(0.8, -0.6, p)}deg) scale(${lerp(0.95, 1.03, p)})`;
+        }
+      };
+    </script>
+  </body>
+</html>

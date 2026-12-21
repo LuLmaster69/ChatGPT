@@ -1,0 +1,102 @@
+{
+  "title": "Compass study | Replace with the episode title",
+  "channel": "Ordinary Time Machine",
+  "layout": "wide",
+  "language": "eng",
+  "locale": "en-US",
+  "fps": 30,
+  "duration": 26,
+  "voice": null,
+  "delayMs": 180,
+  "images": {},
+  "fonts": {},
+  "credits": "Motion study. Replace this text with source, image and audio credits.",
+  "shots": [
+    {
+      "at": 0,
+      "kind": "detail",
+      "label": "01   /   NAVIGATION",
+      "title": "Which way is north?",
+      "read": [
+        {
+          "ready": 0.45,
+          "text": "Which way is north?"
+        }
+      ],
+      "beat": "question"
+    },
+    {
+      "at": 7.5,
+      "kind": "overhead",
+      "label": "02   /   COMPASS",
+      "title": "Watch the needle.",
+      "read": [
+        {
+          "ready": 7.95,
+          "text": "Watch the needle."
+        }
+      ],
+      "beat": "mechanism"
+    },
+    {
+      "at": 15.5,
+      "kind": "counter",
+      "title": "ONE FULL TURN",
+      "value": 360,
+      "land": 17.9,
+      "unit": "DEGREES",
+      "beat": "answer"
+    },
+    {
+      "at": 22,
+      "kind": "end",
+      "title": "Ordinary Time Machine",
+      "note": "Subscribe for more history",
+      "read": [
+        {
+          "ready": 22.45,
+          "text": "Subscribe for more history"
+        }
+      ],
+      "beat": "credit"
+    }
+  ],
+  "audit": [
+    0.5,
+    5,
+    8.5,
+    14,
+    16,
+    20.8,
+    24
+  ],
+  "score": {
+    "music": 0.7,
+    "effects": 0.56,
+    "voice": 1.08,
+    "semitones": 2,
+    "pulse": false,
+    "fade": 1.2,
+    "duckDb": 4,
+    "accents": false
+  },
+  "cues": [
+    {
+      "type": "room",
+      "t": 0,
+      "duration": 26,
+      "gain": 0.9
+    },
+    {
+      "type": "cloth",
+      "t": 7.7,
+      "gain": 0.55
+    },
+    {
+      "type": "paper",
+      "t": 15.57,
+      "duration": 0.49,
+      "gain": 0.38
+    }
+  ]
+}

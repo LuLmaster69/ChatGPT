@@ -1,0 +1,27 @@
+{
+  "title": "",
+  "channel": "Ordinary Time Machine",
+  "layout": "wide",
+  "language": "eng",
+  "locale": "en-US",
+  "fps": 30,
+  "duration": null,
+  "voice": null,
+  "delayMs": 0,
+  "images": {},
+  "fonts": {},
+  "shots": [],
+  "audit": [],
+  "score": {
+    "music": 0.26,
+    "effects": 0.6,
+    "voice": 1.08,
+    "duckDb": 4,
+    "accents": false,
+    "pulse": false,
+    "fade": 1.6
+  },
+  "cues": [],
+  "direction": "",
+  "canvasOnly": true
+}

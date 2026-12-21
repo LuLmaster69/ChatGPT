@@ -1,0 +1,137 @@
+{
+  "title": "The archive vault | Motion study",
+  "channel": "Ordinary Time Machine",
+  "language": "eng",
+  "layout": "wide",
+  "html": true,
+  "duration": 33.6,
+  "fps": 30,
+  "voice": null,
+  "credits": "Illustrations and test values for layout only.",
+  "shots": [
+    {
+      "at": 0,
+      "kind": "plan"
+    },
+    {
+      "at": 3.6,
+      "kind": "hook"
+    },
+    {
+      "at": 5.3,
+      "kind": "cutaway"
+    },
+    {
+      "at": 9.35,
+      "kind": "mechanism"
+    },
+    {
+      "at": 12.15,
+      "kind": "collage"
+    },
+    {
+      "at": 17.85,
+      "kind": "walk"
+    },
+    {
+      "at": 20.55,
+      "kind": "diagram"
+    },
+    {
+      "at": 26.45,
+      "kind": "counter-study"
+    },
+    {
+      "at": 30.4,
+      "kind": "close"
+    }
+  ],
+  "audit": [
+    9.02,
+    15.95,
+    25.83,
+    29.91
+  ],
+  "score": {
+    "music": 0.9,
+    "pulse": true
+  },
+  "cues": [
+    {
+      "type": "ping",
+      "t": 1.08
+    },
+    {
+      "type": "boom",
+      "t": 3.61
+    },
+    {
+      "type": "click",
+      "t": 5.4
+    },
+    {
+      "type": "click",
+      "t": 6.95
+    },
+    {
+      "type": "click",
+      "t": 8.15
+    },
+    {
+      "type": "paper",
+      "t": 12.19
+    },
+    {
+      "type": "paper",
+      "t": 13.1
+    },
+    {
+      "type": "paper",
+      "t": 13.71
+    },
+    {
+      "type": "paper",
+      "t": 15.22
+    },
+    {
+      "type": "step",
+      "t": 17.85
+    },
+    {
+      "type": "step",
+      "t": 18.41
+    },
+    {
+      "type": "step",
+      "t": 18.97
+    },
+    {
+      "type": "step",
+      "t": 19.53
+    },
+    {
+      "type": "step",
+      "t": 20.09
+    },
+    {
+      "type": "ping",
+      "t": 21.9
+    },
+    {
+      "type": "ping",
+      "t": 23.7
+    },
+    {
+      "type": "ping",
+      "t": 24.95
+    },
+    {
+      "type": "boom",
+      "t": 26.45
+    },
+    {
+      "type": "bell",
+      "t": 30.41
+    }
+  ]
+}

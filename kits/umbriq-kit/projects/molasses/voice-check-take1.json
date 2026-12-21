@@ -1,0 +1,210 @@
+{
+  "verdict": "FAIL",
+  "fails": [
+    "only 0.28 s between paragraphs 1 and 2",
+    "only 0.26 s between paragraphs 4 and 5",
+    "paragraph 8 at 212 wpm"
+  ],
+  "advice": [
+    "leave a full breath after paragraph 1",
+    "leave a full breath after paragraph 4",
+    "paragraph 8: slow down, it sounds rushed"
+  ],
+  "script_notes": [],
+  "metrics": {
+    "duration_s": 93.454,
+    "speech_s": 81.84,
+    "coverage": 1.0,
+    "wpm": 170.8,
+    "rate_cv": 0.162,
+    "pause_sentence_mean": 0.593,
+    "pause_paragraph_mean": 0.614,
+    "pause_max": 0.8,
+    "pitch_median_hz": 128.6,
+    "pitch_range_st": 20.21,
+    "rising_end_share": 0.12,
+    "loud_std_db": 4.53
+  },
+  "limits": {
+    "coverage": 0.97,
+    "wpm": [
+      125,
+      172
+    ],
+    "rate_cv": 0.07,
+    "pause_sentence": 0.28,
+    "pause_paragraph": 0.55,
+    "pause_max": 2.2,
+    "pause_paragraph_min": 0.45,
+    "para_wpm": [
+      112,
+      188
+    ],
+    "pitch_range": 4.0,
+    "rising_ends": 0.35,
+    "loud_std": 2.0
+  },
+  "paragraphs": [
+    {
+      "para": 1,
+      "start": 0.0,
+      "end": 11.84,
+      "wpm": 141.9,
+      "gap_after": 0.28
+    },
+    {
+      "para": 2,
+      "start": 12.12,
+      "end": 22.44,
+      "wpm": 157.0,
+      "gap_after": 0.8
+    },
+    {
+      "para": 3,
+      "start": 23.24,
+      "end": 39.4,
+      "wpm": 163.4,
+      "gap_after": 0.72
+    },
+    {
+      "para": 4,
+      "start": 40.12,
+      "end": 46.6,
+      "wpm": 175.9,
+      "gap_after": 0.26
+    },
+    {
+      "para": 5,
+      "start": 46.86,
+      "end": 57.58,
+      "wpm": 156.7,
+      "gap_after": 0.8
+    },
+    {
+      "para": 6,
+      "start": 58.38,
+      "end": 75.5,
+      "wpm": 157.7,
+      "gap_after": 0.72
+    },
+    {
+      "para": 7,
+      "start": 76.22,
+      "end": 88.86,
+      "wpm": 137.7,
+      "gap_after": 0.72
+    },
+    {
+      "para": 8,
+      "start": 89.58,
+      "end": 93.26,
+      "wpm": 212.0,
+      "gap_after": null
+    }
+  ],
+  "differences": [],
+  "sentence_ends": [
+    {
+      "sentence": "After days of frost it climbed past forty degrees, and the N",
+      "slope_st_per_s": 1.83,
+      "lift_st": -0.38,
+      "end_vs_sentence_st": -4.5
+    },
+    {
+      "sentence": "Over Commercial Street stood a steel tank fifty feet tall, f",
+      "slope_st_per_s": -0.31,
+      "lift_st": -0.0,
+      "end_vs_sentence_st": -5.91
+    },
+    {
+      "sentence": "Its owner turned the syrup into alcohol for drinks and munit",
+      "slope_st_per_s": 26.49,
+      "lift_st": 4.72,
+      "end_vs_sentence_st": -1.19
+    },
+    {
+      "sentence": "Nobody tested it properly with water.",
+      "slope_st_per_s": 8.43,
+      "lift_st": 1.5,
+      "end_vs_sentence_st": -4.92
+    },
+    {
+      "sentence": "It leaked from the start, and kids brought pails to catch th",
+      "slope_st_per_s": 22.97,
+      "lift_st": 0.85,
+      "end_vs_sentence_st": -0.53
+    },
+    {
+      "sentence": "The company painted it brown.",
+      "slope_st_per_s": -19.37,
+      "lift_st": -4.59,
+      "end_vs_sentence_st": -4.57
+    },
+    {
+      "sentence": "A few days earlier, it had been topped up with warm molasses",
+      "slope_st_per_s": 9.71,
+      "lift_st": 2.29,
+      "end_vs_sentence_st": -2.35
+    },
+    {
+      "sentence": "A little after noon, the walls split.",
+      "slope_st_per_s": -121.28,
+      "lift_st": -4.73,
+      "end_vs_sentence_st": -5.34
+    },
+    {
+      "sentence": "About two point three million gallons came out at once, at a",
+      "slope_st_per_s": -10.25,
+      "lift_st": -1.12,
+      "end_vs_sentence_st": -3.81
+    },
+    {
+      "sentence": "The wave shoved buildings off their foundations and buckled ",
+      "slope_st_per_s": -17.01,
+      "lift_st": -4.37,
+      "end_vs_sentence_st": -4.93
+    },
+    {
+      "sentence": "Then the cold made it worse.",
+      "slope_st_per_s": 9.38,
+      "lift_st": 2.31,
+      "end_vs_sentence_st": -0.32
+    },
+    {
+      "sentence": "Harvard researchers found that cooling molasses by about eig",
+      "slope_st_per_s": -104.96,
+      "lift_st": -4.29,
+      "end_vs_sentence_st": -0.63
+    },
+    {
+      "sentence": "As the afternoon cooled, the syrup held people where they fe",
+      "slope_st_per_s": -104.43,
+      "lift_st": -6.23,
+      "end_vs_sentence_st": -5.5
+    },
+    {
+      "sentence": "Twenty-one died, and about a hundred and fifty were hurt.",
+      "slope_st_per_s": -85.67,
+      "lift_st": -3.41,
+      "end_vs_sentence_st": -1.89
+    },
+    {
+      "sentence": "The company blamed anarchists.",
+      "slope_st_per_s": -70.28,
+      "lift_st": -5.82,
+      "end_vs_sentence_st": -2.13
+    },
+    {
+      "sentence": "In nineteen twenty-five, a court-appointed auditor blamed th",
+      "slope_st_per_s": -55.79,
+      "lift_st": -4.33,
+      "end_vs_sentence_st": -2.94
+    },
+    {
+      "sentence": "The historian Stephen Puleo calls that case one reason engin",
+      "slope_st_per_s": -63.05,
+      "lift_st": -4.64,
+      "end_vs_sentence_st": -6.21
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+1
+00:00:00,300 --> 00:00:01,946
+Fold a strip of paper in half,
+
+2
+00:00:01,946 --> 00:00:03,827
+and it gets twice as thick.
+
+3
+00:00:03,877 --> 00:00:06,294
+Each fold doubles it again. Two folds,
+
+4
+00:00:06,294 --> 00:00:08,730
+four layers. Three folds, eight.
+
+5
+00:00:08,780 --> 00:00:10,671
+Make it from a material, and let the
+
+6
+00:00:10,671 --> 00:00:12,987
+shadows do the explaining.

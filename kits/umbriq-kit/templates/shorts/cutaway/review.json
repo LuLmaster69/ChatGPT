@@ -1,0 +1,7 @@
+{
+  "clock": "study",
+  "samples": [0.02, 0.06, 0.24, 0.335, 0.42, 0.505, 0.6, 0.715, 0.965],
+  "vertical": [0, 0.04, 1, 0.8],
+  "wide": [0, 0, 1, 1],
+  "focus": "Follow one cause at a time. While the piston rises, its own valve must be shut and the bottom valve open. While it sinks, the other way round. Both hands stay on the handle. The rod stays joined to the piston, the chain stays straight above the rod, and nothing passes through a wall. Labels point at the part they name."
+}

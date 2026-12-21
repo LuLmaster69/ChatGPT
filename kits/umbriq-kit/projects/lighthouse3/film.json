@@ -1,0 +1,274 @@
+{
+  "title": "The Lighthouse That Had to Move",
+  "channel": "Ordinary Time Machine",
+  "layout": "wide",
+  "language": "eng",
+  "locale": "en-US",
+  "fps": 30,
+  "duration": 85,
+  "voice": "voice-edit.flac",
+  "delayMs": 400,
+  "images": {},
+  "fonts": {},
+  "credits": "Illustrative 3D reconstruction of the Cape Hatteras Lighthouse, North Carolina, from 1870 to its 1999 relocation. Figures from the U.S. National Park Service. Narration in the narrator's default voice. Score and effects synthesized.",
+  "shots": [
+    {
+      "at": 0,
+      "kind": "open",
+      "hits": {
+        "span": 5.68
+      }
+    },
+    {
+      "at": 7.493,
+      "kind": "walk"
+    },
+    {
+      "at": 10.613,
+      "kind": "storm",
+      "hits": {
+        "from": 11.443,
+        "to": 20.048
+      }
+    },
+    {
+      "at": 21.558,
+      "kind": "defences",
+      "hits": {
+        "bags": 25.148,
+        "groins": 26.098,
+        "sand": 27.398,
+        "weed": 30.388,
+        "fail": 32.498
+      }
+    },
+    {
+      "at": 34.088,
+      "kind": "proposal",
+      "hits": {
+        "move": 40.818
+      }
+    },
+    {
+      "at": 43.34,
+      "kind": "weight",
+      "hits": {
+        "tons": 47.14,
+        "century": 51.96
+      }
+    },
+    {
+      "at": 53.51,
+      "kind": "lift",
+      "hits": {
+        "lift": 56.51
+      }
+    },
+    {
+      "at": 59.69,
+      "kind": "push",
+      "hits": {
+        "push": 60.54,
+        "five": 62.66
+      }
+    },
+    {
+      "at": 64.28,
+      "kind": "travel"
+    },
+    {
+      "at": 69.326,
+      "kind": "today",
+      "hits": {
+        "stones": 69.874,
+        "surf": 76.92
+      }
+    },
+    {
+      "at": 79.858,
+      "kind": "end"
+    }
+  ],
+  "audit": [
+    1.0,
+    6.76,
+    9.093,
+    14.967,
+    20.742,
+    26.548,
+    31.468,
+    33.648,
+    41.968,
+    48.16,
+    52.66,
+    58.24,
+    63.04,
+    67.24,
+    71.356,
+    78.276,
+    82.958
+  ],
+  "score": {
+    "music": 0.5,
+    "effects": 0.8,
+    "voice": 1.08,
+    "semitones": 0,
+    "pulse": false,
+    "fade": 3.0
+  },
+  "cues": [
+    {
+      "type": "wind",
+      "t": 0.0,
+      "duration": 43.74,
+      "gain": 0.55
+    },
+    {
+      "type": "wind",
+      "t": 43.068,
+      "duration": 41.932,
+      "gain": 0.55
+    },
+    {
+      "type": "water",
+      "t": 0.0,
+      "duration": 10.613,
+      "gain": 0.9,
+      "pan": 0.3
+    },
+    {
+      "type": "wind",
+      "t": 10.613,
+      "duration": 10.995,
+      "gain": 1.1
+    },
+    {
+      "type": "rumble",
+      "t": 10.813,
+      "duration": 10.754,
+      "gain": 0.6
+    },
+    {
+      "type": "water",
+      "t": 10.613,
+      "duration": 11.195,
+      "gain": 1.3,
+      "pan": 0.4
+    },
+    {
+      "type": "water",
+      "t": 21.558,
+      "duration": 12.58,
+      "gain": 0.9,
+      "pan": 0.35
+    },
+    {
+      "type": "paper",
+      "t": 25.148,
+      "gain": 0.5
+    },
+    {
+      "type": "paper",
+      "t": 26.098,
+      "gain": 0.5
+    },
+    {
+      "type": "paper",
+      "t": 27.398,
+      "gain": 0.5
+    },
+    {
+      "type": "paper",
+      "t": 30.388,
+      "gain": 0.5
+    },
+    {
+      "type": "water",
+      "t": 34.088,
+      "duration": 9.252,
+      "gain": 0.6,
+      "pan": 0.3
+    },
+    {
+      "type": "bell",
+      "t": 40.868,
+      "freq": 392,
+      "gain": 0.45
+    },
+    {
+      "type": "rumble",
+      "t": 56.46,
+      "duration": 2.88,
+      "gain": 0.6
+    },
+    {
+      "type": "click",
+      "t": 56.51,
+      "gain": 0.5
+    },
+    {
+      "type": "click",
+      "t": 60.54,
+      "gain": 0.55
+    },
+    {
+      "type": "rumble",
+      "t": 60.54,
+      "duration": 0.82,
+      "gain": 0.4
+    },
+    {
+      "type": "click",
+      "t": 61.79,
+      "gain": 0.55
+    },
+    {
+      "type": "rumble",
+      "t": 61.79,
+      "duration": 0.82,
+      "gain": 0.4
+    },
+    {
+      "type": "click",
+      "t": 63.04,
+      "gain": 0.55
+    },
+    {
+      "type": "rumble",
+      "t": 63.04,
+      "duration": 0.9,
+      "gain": 0.4
+    },
+    {
+      "type": "click",
+      "t": 64.29,
+      "gain": 0.55
+    },
+    {
+      "type": "rumble",
+      "t": 64.29,
+      "duration": 0.9,
+      "gain": 0.4
+    },
+    {
+      "type": "rumble",
+      "t": 64.28,
+      "duration": 5.12,
+      "gain": 0.35
+    },
+    {
+      "type": "water",
+      "t": 69.326,
+      "duration": 15.674,
+      "gain": 0.7,
+      "pan": 0.35
+    },
+    {
+      "type": "bell",
+      "t": 80.058,
+      "freq": 392,
+      "gain": 0.75
+    }
+  ],
+  "palette": "coast"
+}

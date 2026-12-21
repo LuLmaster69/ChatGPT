@@ -1,0 +1,23 @@
+1
+00:00:00,300 --> 00:00:03,410
+A story from 1850 looks best in
+
+2
+00:00:03,410 --> 00:00:06,217
+the print style of 1850.
+
+3
+00:00:06,267 --> 00:00:08,064
+Draw the scene in greys, and the
+
+4
+00:00:08,064 --> 00:00:10,092
+kit engraves it line by line.
+
+5
+00:00:10,142 --> 00:00:11,635
+Keep the type and the paper
+
+6
+00:00:11,635 --> 00:00:13,856
+true to the period too.

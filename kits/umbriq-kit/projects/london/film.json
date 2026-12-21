@@ -1,0 +1,279 @@
+{
+  "title": "Одна остановка. Зачем ехать в другую сторону? | Лондон, 1863",
+  "channel": "Ordinary Time Machine",
+  "layout": "wide",
+  "language": "rus",
+  "locale": "ru-RU",
+  "fps": 24,
+  "duration": 150,
+  "voice": null,
+  "delayMs": 0,
+  "masterMix": "final.m4a",
+  "images": {
+    "station": "station.jpg",
+    "train": "train.jpg",
+    "trial": "trial2.jpg"
+  },
+  "fonts": {},
+  "credits": "Ordinary Time Machine • Лондон, 10 января 1863 года. Клерк вымышлен. События по репортажу об открытии Metropolitan Railway, The Guardian, 11 января 1863 г. https://www.theguardian.com/world/1863/jan/11/transport.uk • Гравюра по Illustrated London News, 13.09.1862, из Old and New London (British Library). Литографии — S. J. Hodson, Bellmouth, Praed Street и неизвестный художник, Baker Street Station (Science Museum). Wikimedia Commons, public domain. Билеты, газета, маршрут и интерьер — художественная реконструкция. Голос — Fish Audio S3 Pro через OpenRouter.",
+  "shots": [
+    {
+      "kind": "dawn",
+      "at": 0,
+      "read": [
+        {
+          "ready": 1.35,
+          "until": 6.95,
+          "type": "number",
+          "text": "Лондон · 10 января 1863 года"
+        }
+      ],
+      "beat": "setting"
+    },
+    {
+      "kind": "clerk",
+      "at": 7.25,
+      "read": [
+        {
+          "ready": 7.85,
+          "until": 12.35,
+          "type": "text",
+          "text": "Клерк — вымышленный герой"
+        }
+      ],
+      "beat": "viewpoint"
+    },
+    {
+      "kind": "ticket",
+      "at": 12.75,
+      "read": [
+        {
+          "ready": 15.1,
+          "until": 19.94,
+          "type": "reveal",
+          "text": "Кингс-Кросс → Паддингтон"
+        }
+      ],
+      "beat": "question"
+    },
+    {
+      "kind": "railway",
+      "at": 20.15,
+      "read": [
+        {
+          "ready": 21,
+          "until": 25.94,
+          "type": "text",
+          "text": "Первая подземная железная дорога"
+        }
+      ],
+      "beat": "context"
+    },
+    {
+      "kind": "trial",
+      "at": 26.25,
+      "read": [
+        {
+          "ready": 33.25,
+          "until": 35.39,
+          "type": "anticipation",
+          "text": "Где крыша?"
+        },
+        {
+          "ready": 35.92,
+          "until": 39.68,
+          "type": "text",
+          "text": "Пробная поездка · По гравюре 1862 года"
+        }
+      ],
+      "beat": "evidence"
+    },
+    {
+      "kind": "coaches",
+      "at": 39.9,
+      "read": [],
+      "beat": "correction"
+    },
+    {
+      "kind": "route",
+      "at": 44.75,
+      "read": [
+        {
+          "ready": 45.55,
+          "until": 53.75,
+          "type": "comparison",
+          "text": "Кингс-Кросс и Фаррингдон-стрит"
+        }
+      ],
+      "beat": "orient"
+    },
+    {
+      "kind": "arrival",
+      "at": 53.85,
+      "read": [
+        {
+          "ready": 56.2,
+          "until": 59.32,
+          "type": "anticipation",
+          "text": "Прибытие поезда"
+        }
+      ],
+      "beat": "anticipation"
+    },
+    {
+      "kind": "refusal",
+      "at": 61.6,
+      "read": [
+        {
+          "ready": 62.7,
+          "until": 68.2,
+          "type": "number",
+          "text": "Полтора часа без билетов до Фаррингдона"
+        },
+        {
+          "ready": 69.37,
+          "until": 72.62,
+          "type": "reveal",
+          "text": "Билет до Паддингтона"
+        }
+      ],
+      "beat": "obstacle"
+    },
+    {
+      "kind": "reading",
+      "at": 72.65,
+      "read": [
+        {
+          "ready": 78.1,
+          "until": 83.2,
+          "type": "reveal",
+          "text": "Газета в свете фонаря"
+        },
+        {
+          "ready": 89.8,
+          "until": 94.3,
+          "type": "reveal",
+          "text": "Пламя дрожит"
+        }
+      ],
+      "beat": "experience"
+    },
+    {
+      "kind": "wheels",
+      "at": 94.35,
+      "read": [],
+      "beat": "cause"
+    },
+    {
+      "kind": "cloud",
+      "at": 99.5,
+      "read": [
+        {
+          "ready": 106.45,
+          "until": 109,
+          "type": "anticipation",
+          "text": "Пар или дым?"
+        }
+      ],
+      "beat": "uncertainty"
+    },
+    {
+      "kind": "terminus",
+      "at": 114.58,
+      "read": [
+        {
+          "ready": 115.7,
+          "until": 119.01,
+          "type": "text",
+          "text": "Паддингтон"
+        }
+      ],
+      "beat": "arrival"
+    },
+    {
+      "kind": "back",
+      "at": 119.1,
+      "read": [
+        {
+          "ready": 119.55,
+          "until": 128.55,
+          "type": "comparison",
+          "text": "Возвращение через Кингс-Кросс"
+        }
+      ],
+      "beat": "explanation"
+    },
+    {
+      "kind": "seated",
+      "at": 128.6,
+      "read": [
+        {
+          "ready": 130.75,
+          "until": 137.4,
+          "type": "text",
+          "text": "Кингс-Кросс"
+        },
+        {
+          "ready": 139.95,
+          "until": 143.05,
+          "type": "reveal",
+          "text": "Место у окна"
+        }
+      ],
+      "beat": "answer"
+    },
+    {
+      "kind": "last",
+      "at": 143.25,
+      "read": [
+        {
+          "ready": 144.1,
+          "until": 149.2,
+          "type": "text",
+          "text": "Подпишитесь, чтобы увидеть новые истории"
+        }
+      ],
+      "beat": "credit"
+    }
+  ],
+  "audit": [
+    3,
+    8.8,
+    15,
+    23.8,
+    27.6,
+    33,
+    38,
+    43,
+    49.6,
+    55.5,
+    58.7,
+    60.7,
+    64,
+    69.5,
+    73.5,
+    76,
+    78.1,
+    81,
+    84,
+    86.2,
+    89,
+    92,
+    96,
+    100,
+    103,
+    105,
+    107,
+    109.5,
+    113.8,
+    116,
+    122,
+    125,
+    130,
+    135,
+    139,
+    142,
+    147.5
+  ],
+  "direction": "A Victorian railway print brought to life. Warm gaslight, dark wood, cream paper, brass and the viewpoint of a passenger."
+}

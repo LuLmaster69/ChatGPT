@@ -1,0 +1,2 @@
+REPLACE_ME
+Write only the words to speak and any optional English emotion directions in this file.

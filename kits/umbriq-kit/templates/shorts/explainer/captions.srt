@@ -1,0 +1,31 @@
+1
+00:00:00,300 --> 00:00:02,812
+Before 1914, a ship from New York
+
+2
+00:00:02,812 --> 00:00:05,172
+to San Francisco sailed all the
+
+3
+00:00:05,172 --> 00:00:07,475
+way around South America.
+
+4
+00:00:07,525 --> 00:00:11,915
+That trip was about 22,500 km.
+
+5
+00:00:11,965 --> 00:00:16,819
+The Panama Canal cut it to about 9,500 km.
+
+6
+00:00:16,869 --> 00:00:19,758
+France began digging in 1881 and
+
+7
+00:00:19,758 --> 00:00:22,105
+gave up. The United States
+
+8
+00:00:22,105 --> 00:00:25,492
+finished the canal in 1914.

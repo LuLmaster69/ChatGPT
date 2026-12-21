@@ -1,0 +1,48 @@
+{
+  "film": "Dune Part Two 2024",
+  "question": "When does a promise become an order?",
+  "beats": [
+    {
+      "seconds": 14,
+      "turn": "The invitation",
+      "scene": "Paul addresses the southern council wide shot",
+      "real": "Hong's followers gather around a promise of a new kingdom",
+      "line": "[confide, stress promise] Listen to the promise. For a moment, you can hear why someone would follow him.",
+      "cue": "follow",
+      "motion": "Cutout rig and liquid simulation",
+      "action": "Tip the measure upright before the first drop falls and pass it toward the departing column.",
+      "insight": "Let the audience feel the appeal before asking what it costs.",
+      "original": "A desert courier lifts a clay vessel above a bowl and turns toward a distant standard.",
+      "assets": "Flow art from desert-courier.json, separate vessel, clean plate, bowl and articulated forearm.",
+      "result": "The bowl is still empty as the column leaves."
+    },
+    {
+      "seconds": 12,
+      "turn": "The crowd answers",
+      "scene": "Fremen crowd council reaction",
+      "real": "The Taiping take Nanjing",
+      "line": "[surge, run the first two clauses together] They gather, they march, they take a capital. Who can tell them to go home?",
+      "cue": "capital",
+      "motion": "cutout",
+      "action": "Match the crowd to an original ink formation. Pass banners behind the gate and close it across the road.",
+      "insight": "Once a movement has its own institutions, its founder has to reckon with them.",
+      "original": "A gatekeeper watches an ink column pass into the city.",
+      "assets": "Flow gate illustration, hinged gate leaves, separate banners and a route overlay.",
+      "result": "The closing doors cut off the retreat route."
+    },
+    {
+      "seconds": 15,
+      "turn": "Recognition becomes judgment",
+      "scene": "Chani reaction final sequence close up",
+      "real": "The person speaking for heaven can challenge the king",
+      "line": "[turn, lower on obey] You wanted somebody to believe you. Now you have to obey them.",
+      "cue": "obey",
+      "motion": "match",
+      "action": "Move the stamp onto the second decree as the narrator says obey.",
+      "insight": "The same crowd can look like liberation to a believer and captivity to someone who knows the leader.",
+      "original": "A clerk chooses between two rival decrees.",
+      "assets": "A clean desk, two papers, a tracked stamp and a foreground sleeve.",
+      "result": "Only the rival order carries the seal."
+    }
+  ]
+}

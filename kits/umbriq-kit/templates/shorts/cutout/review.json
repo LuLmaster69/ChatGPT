@@ -1,0 +1,14 @@
+{
+  "clock": "study",
+  "samples": [0.01, 0.17, 0.30, 0.52, 0.81, 0.91],
+  "wide": [0.26, 0.015, 0.62, 0.65],
+  "vertical": [0.085, 0.23, 0.68, 0.60],
+  "focus": "Trace the signalling sleeve from shoulder through the glove to the flagpole. Check the resting arm, overlap and grip through both turns.",
+  "anatomy": {
+    "near": "right",
+    "shoulders": {"right": "painted", "left": [210,204]},
+    "arms": [
+      {"id": "signal", "hand": "right", "mirror_x": false, "socket": "left", "layer": "back", "scale": 0.94, "limits": [-24,54]}
+    ]
+  }
+}

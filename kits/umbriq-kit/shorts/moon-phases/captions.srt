@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:02,208
+The Moon's phases have nothing
+
+2
+00:00:02,208 --> 00:00:04,261
+to do with Earth's shadow.
+
+3
+00:00:04,311 --> 00:00:05,917
+Sunlight always lights
+
+4
+00:00:05,917 --> 00:00:08,142
+exactly half of the Moon.
+
+5
+00:00:08,192 --> 00:00:10,504
+As the Moon circles us every
+
+6
+00:00:10,504 --> 00:00:12,899
+29.5 days, we see a different
+
+7
+00:00:12,899 --> 00:00:15,199
+share of that lit half.
+
+8
+00:00:15,249 --> 00:00:17,686
+Side-on to the Sun, we see half of
+
+9
+00:00:17,686 --> 00:00:20,165
+the lit half: a quarter Moon.
+
+10
+00:00:20,215 --> 00:00:22,607
+Earth's shadow reaches the Moon
+
+11
+00:00:22,607 --> 00:00:25,154
+only in a lunar eclipse, and then
+
+12
+00:00:25,154 --> 00:00:28,187
+its edge is curved and red.

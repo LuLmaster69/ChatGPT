@@ -1,0 +1,15 @@
+{
+ "frames_s": 27.9,
+ "duration_s": 29.74,
+ "size": "480x854@30",
+ "cpu": 4,
+ "mb": 1.26,
+ "qa": "pass",
+ "qa_s": 1.8,
+ "total_s": 42.2,
+ "loudness": {
+  "lufs": -14.5,
+  "lra": 3.6,
+  "true_peak": -1.2
+ }
+}

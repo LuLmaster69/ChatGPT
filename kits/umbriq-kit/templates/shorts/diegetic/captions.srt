@@ -1,0 +1,23 @@
+1
+00:00:00,300 --> 00:00:01,944
+One blip on the screen, and the
+
+2
+00:00:01,944 --> 00:00:03,617
+whole story hangs on it.
+
+3
+00:00:03,667 --> 00:00:05,446
+The beam sweeps once every two
+
+4
+00:00:05,446 --> 00:00:07,566
+seconds. Watch what it finds.
+
+5
+00:00:07,616 --> 00:00:09,457
+Swap this device for yours, and
+
+6
+00:00:09,457 --> 00:00:12,070
+keep every label true to it.

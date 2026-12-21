@@ -1,0 +1,1014 @@
+{
+ "unit": "seconds from the start of the take",
+ "words": [
+  {
+   "text": "When",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "text": "the",
+   "start": 0.16,
+   "end": 0.24
+  },
+  {
+   "text": "Cape",
+   "start": 0.24,
+   "end": 0.56
+  },
+  {
+   "text": "Hatteras",
+   "start": 0.56,
+   "end": 1.04
+  },
+  {
+   "text": "lighthouse",
+   "start": 1.04,
+   "end": 1.68
+  },
+  {
+   "text": "was",
+   "start": 1.68,
+   "end": 1.84
+  },
+  {
+   "text": "finished",
+   "start": 1.84,
+   "end": 2.32
+  },
+  {
+   "text": "in",
+   "start": 2.32,
+   "end": 2.48
+  },
+  {
+   "text": "eighteen",
+   "start": 2.56,
+   "end": 2.96
+  },
+  {
+   "text": "seventy",
+   "start": 2.96,
+   "end": 3.52
+  },
+  {
+   "text": "the",
+   "start": 4.0,
+   "end": 4.16
+  },
+  {
+   "text": "ocean",
+   "start": 4.16,
+   "end": 4.56
+  },
+  {
+   "text": "was",
+   "start": 4.64,
+   "end": 4.72
+  },
+  {
+   "text": "a",
+   "start": 4.72,
+   "end": 4.8
+  },
+  {
+   "text": "good",
+   "start": 4.8,
+   "end": 5.12
+  },
+  {
+   "text": "fifteen",
+   "start": 5.28,
+   "end": 5.76
+  },
+  {
+   "text": "hundred",
+   "start": 5.76,
+   "end": 6.24
+  },
+  {
+   "text": "feet",
+   "start": 6.24,
+   "end": 6.56
+  },
+  {
+   "text": "away",
+   "start": 6.56,
+   "end": 7.04
+  },
+  {
+   "text": "That's",
+   "start": 7.198,
+   "end": 7.358
+  },
+  {
+   "text": "a",
+   "start": 7.358,
+   "end": 7.438
+  },
+  {
+   "text": "long",
+   "start": 7.438,
+   "end": 7.918
+  },
+  {
+   "text": "walk",
+   "start": 7.918,
+   "end": 8.318
+  },
+  {
+   "text": "over",
+   "start": 8.318,
+   "end": 8.478
+  },
+  {
+   "text": "sand",
+   "start": 8.478,
+   "end": 9.038
+  },
+  {
+   "text": "and",
+   "start": 9.038,
+   "end": 9.198
+  },
+  {
+   "text": "dunes",
+   "start": 9.198,
+   "end": 9.838
+  },
+  {
+   "text": "That",
+   "start": 10.558,
+   "end": 10.811
+  },
+  {
+   "text": "beach",
+   "start": 10.811,
+   "end": 11.148
+  },
+  {
+   "text": "never",
+   "start": 11.148,
+   "end": 11.485
+  },
+  {
+   "text": "stayed",
+   "start": 11.485,
+   "end": 11.822
+  },
+  {
+   "text": "put",
+   "start": 11.906,
+   "end": 12.074
+  },
+  {
+   "text": "though",
+   "start": 12.158,
+   "end": 12.411
+  },
+  {
+   "text": "Every",
+   "start": 13.0,
+   "end": 13.337
+  },
+  {
+   "text": "storm",
+   "start": 13.337,
+   "end": 13.843
+  },
+  {
+   "text": "took",
+   "start": 13.843,
+   "end": 14.095
+  },
+  {
+   "text": "a",
+   "start": 14.095,
+   "end": 14.095
+  },
+  {
+   "text": "little",
+   "start": 14.095,
+   "end": 14.432
+  },
+  {
+   "text": "more",
+   "start": 14.432,
+   "end": 14.769
+  },
+  {
+   "text": "of",
+   "start": 14.769,
+   "end": 14.937
+  },
+  {
+   "text": "it",
+   "start": 14.937,
+   "end": 15.106
+  },
+  {
+   "text": "and",
+   "start": 15.527,
+   "end": 15.611
+  },
+  {
+   "text": "by",
+   "start": 15.611,
+   "end": 15.779
+  },
+  {
+   "text": "nineteen",
+   "start": 15.779,
+   "end": 16.285
+  },
+  {
+   "text": "seventy",
+   "start": 16.285,
+   "end": 16.874
+  },
+  {
+   "text": "the",
+   "start": 17.127,
+   "end": 17.211
+  },
+  {
+   "text": "waves",
+   "start": 17.211,
+   "end": 17.716
+  },
+  {
+   "text": "were",
+   "start": 17.716,
+   "end": 17.8
+  },
+  {
+   "text": "breaking",
+   "start": 17.8,
+   "end": 18.306
+  },
+  {
+   "text": "about",
+   "start": 18.306,
+   "end": 18.558
+  },
+  {
+   "text": "a",
+   "start": 18.558,
+   "end": 18.643
+  },
+  {
+   "text": "hundred",
+   "start": 18.643,
+   "end": 19.148
+  },
+  {
+   "text": "and",
+   "start": 19.148,
+   "end": 19.232
+  },
+  {
+   "text": "twenty",
+   "start": 19.232,
+   "end": 19.653
+  },
+  {
+   "text": "feet",
+   "start": 19.653,
+   "end": 20.074
+  },
+  {
+   "text": "from",
+   "start": 20.074,
+   "end": 20.243
+  },
+  {
+   "text": "the",
+   "start": 20.243,
+   "end": 20.327
+  },
+  {
+   "text": "tower",
+   "start": 20.327,
+   "end": 20.832
+  },
+  {
+   "text": "People",
+   "start": 21.633,
+   "end": 21.873
+  },
+  {
+   "text": "tried",
+   "start": 21.873,
+   "end": 22.273
+  },
+  {
+   "text": "just",
+   "start": 22.273,
+   "end": 22.513
+  },
+  {
+   "text": "about",
+   "start": 22.513,
+   "end": 22.673
+  },
+  {
+   "text": "everything",
+   "start": 22.833,
+   "end": 23.313
+  },
+  {
+   "text": "to",
+   "start": 23.393,
+   "end": 23.393
+  },
+  {
+   "text": "hold",
+   "start": 23.393,
+   "end": 23.713
+  },
+  {
+   "text": "the",
+   "start": 23.713,
+   "end": 23.793
+  },
+  {
+   "text": "sea",
+   "start": 23.793,
+   "end": 24.033
+  },
+  {
+   "text": "back",
+   "start": 24.033,
+   "end": 24.433
+  },
+  {
+   "text": "sandbags",
+   "start": 24.753,
+   "end": 25.633
+  },
+  {
+   "text": "steel",
+   "start": 25.713,
+   "end": 26.193
+  },
+  {
+   "text": "groins",
+   "start": 26.193,
+   "end": 26.753
+  },
+  {
+   "text": "tons",
+   "start": 26.993,
+   "end": 27.393
+  },
+  {
+   "text": "of",
+   "start": 27.393,
+   "end": 27.553
+  },
+  {
+   "text": "fresh",
+   "start": 27.633,
+   "end": 27.873
+  },
+  {
+   "text": "sand",
+   "start": 27.873,
+   "end": 28.353
+  },
+  {
+   "text": "and",
+   "start": 28.673,
+   "end": 28.833
+  },
+  {
+   "text": "at",
+   "start": 28.833,
+   "end": 28.913
+  },
+  {
+   "text": "one",
+   "start": 28.913,
+   "end": 29.153
+  },
+  {
+   "text": "point",
+   "start": 29.153,
+   "end": 29.473
+  },
+  {
+   "text": "even",
+   "start": 29.713,
+   "end": 29.953
+  },
+  {
+   "text": "artificial",
+   "start": 30.033,
+   "end": 30.753
+  },
+  {
+   "text": "seagrass",
+   "start": 30.753,
+   "end": 31.553
+  },
+  {
+   "text": "None",
+   "start": 32.113,
+   "end": 32.433
+  },
+  {
+   "text": "of",
+   "start": 32.433,
+   "end": 32.513
+  },
+  {
+   "text": "it",
+   "start": 32.513,
+   "end": 32.593
+  },
+  {
+   "text": "held",
+   "start": 32.593,
+   "end": 32.913
+  },
+  {
+   "text": "for",
+   "start": 32.913,
+   "end": 33.073
+  },
+  {
+   "text": "long",
+   "start": 33.073,
+   "end": 33.393
+  },
+  {
+   "text": "In",
+   "start": 34.113,
+   "end": 34.273
+  },
+  {
+   "text": "nineteen",
+   "start": 34.273,
+   "end": 34.673
+  },
+  {
+   "text": "eighty-eight",
+   "start": 34.673,
+   "end": 35.233
+  },
+  {
+   "text": "the",
+   "start": 35.553,
+   "end": 35.553
+  },
+  {
+   "text": "National",
+   "start": 35.553,
+   "end": 36.033
+  },
+  {
+   "text": "Academy",
+   "start": 36.033,
+   "end": 36.513
+  },
+  {
+   "text": "of",
+   "start": 36.513,
+   "end": 36.513
+  },
+  {
+   "text": "Sciences",
+   "start": 36.513,
+   "end": 37.233
+  },
+  {
+   "text": "suggested",
+   "start": 37.393,
+   "end": 37.873
+  },
+  {
+   "text": "something",
+   "start": 37.873,
+   "end": 38.273
+  },
+  {
+   "text": "that",
+   "start": 38.273,
+   "end": 38.353
+  },
+  {
+   "text": "sounded",
+   "start": 38.353,
+   "end": 38.753
+  },
+  {
+   "text": "almost",
+   "start": 38.833,
+   "end": 39.313
+  },
+  {
+   "text": "absurd",
+   "start": 39.313,
+   "end": 39.953
+  },
+  {
+   "text": "move",
+   "start": 40.433,
+   "end": 40.913
+  },
+  {
+   "text": "the",
+   "start": 40.993,
+   "end": 41.073
+  },
+  {
+   "text": "whole",
+   "start": 41.073,
+   "end": 41.553
+  },
+  {
+   "text": "lighthouse",
+   "start": 41.553,
+   "end": 42.353
+  },
+  {
+   "text": "A",
+   "start": 43.34,
+   "end": 43.34
+  },
+  {
+   "text": "lot",
+   "start": 43.34,
+   "end": 43.66
+  },
+  {
+   "text": "of",
+   "start": 43.66,
+   "end": 43.82
+  },
+  {
+   "text": "people",
+   "start": 43.82,
+   "end": 44.14
+  },
+  {
+   "text": "weren't",
+   "start": 44.14,
+   "end": 44.46
+  },
+  {
+   "text": "convinced",
+   "start": 44.46,
+   "end": 45.18
+  },
+  {
+   "text": "The",
+   "start": 45.66,
+   "end": 45.74
+  },
+  {
+   "text": "tower",
+   "start": 45.74,
+   "end": 46.06
+  },
+  {
+   "text": "was",
+   "start": 46.06,
+   "end": 46.3
+  },
+  {
+   "text": "nearly",
+   "start": 46.3,
+   "end": 46.62
+  },
+  {
+   "text": "five",
+   "start": 46.78,
+   "end": 47.02
+  },
+  {
+   "text": "thousand",
+   "start": 47.26,
+   "end": 47.74
+  },
+  {
+   "text": "tons",
+   "start": 47.74,
+   "end": 48.22
+  },
+  {
+   "text": "of",
+   "start": 48.22,
+   "end": 48.3
+  },
+  {
+   "text": "brick",
+   "start": 48.46,
+   "end": 48.78
+  },
+  {
+   "text": "and",
+   "start": 48.78,
+   "end": 48.86
+  },
+  {
+   "text": "stone",
+   "start": 48.86,
+   "end": 49.42
+  },
+  {
+   "text": "and",
+   "start": 49.82,
+   "end": 49.9
+  },
+  {
+   "text": "it",
+   "start": 49.9,
+   "end": 50.06
+  },
+  {
+   "text": "had",
+   "start": 50.06,
+   "end": 50.14
+  },
+  {
+   "text": "stood",
+   "start": 50.14,
+   "end": 50.46
+  },
+  {
+   "text": "in",
+   "start": 50.46,
+   "end": 50.54
+  },
+  {
+   "text": "the",
+   "start": 50.54,
+   "end": 50.62
+  },
+  {
+   "text": "same",
+   "start": 50.62,
+   "end": 51.02
+  },
+  {
+   "text": "spot",
+   "start": 51.02,
+   "end": 51.5
+  },
+  {
+   "text": "for",
+   "start": 51.5,
+   "end": 51.58
+  },
+  {
+   "text": "over",
+   "start": 51.66,
+   "end": 51.98
+  },
+  {
+   "text": "a",
+   "start": 51.98,
+   "end": 51.98
+  },
+  {
+   "text": "century",
+   "start": 51.98,
+   "end": 52.78
+  },
+  {
+   "text": "In",
+   "start": 53.5,
+   "end": 53.74
+  },
+  {
+   "text": "June",
+   "start": 53.74,
+   "end": 54.14
+  },
+  {
+   "text": "nineteen",
+   "start": 54.14,
+   "end": 54.54
+  },
+  {
+   "text": "ninety-nine",
+   "start": 54.54,
+   "end": 55.26
+  },
+  {
+   "text": "engineers",
+   "start": 55.58,
+   "end": 56.14
+  },
+  {
+   "text": "lifted",
+   "start": 56.14,
+   "end": 56.62
+  },
+  {
+   "text": "it",
+   "start": 56.62,
+   "end": 56.78
+  },
+  {
+   "text": "off",
+   "start": 56.86,
+   "end": 57.02
+  },
+  {
+   "text": "its",
+   "start": 57.02,
+   "end": 57.18
+  },
+  {
+   "text": "foundation",
+   "start": 57.18,
+   "end": 57.82
+  },
+  {
+   "text": "onto",
+   "start": 57.9,
+   "end": 58.06
+  },
+  {
+   "text": "steel",
+   "start": 58.06,
+   "end": 58.62
+  },
+  {
+   "text": "track",
+   "start": 58.62,
+   "end": 59.1
+  },
+  {
+   "text": "and",
+   "start": 59.42,
+   "end": 59.5
+  },
+  {
+   "text": "hydraulic",
+   "start": 59.5,
+   "end": 60.14
+  },
+  {
+   "text": "jacks",
+   "start": 60.14,
+   "end": 60.54
+  },
+  {
+   "text": "started",
+   "start": 60.54,
+   "end": 60.86
+  },
+  {
+   "text": "pushing",
+   "start": 60.94,
+   "end": 61.34
+  },
+  {
+   "text": "it",
+   "start": 61.34,
+   "end": 61.42
+  },
+  {
+   "text": "inland",
+   "start": 61.5,
+   "end": 61.98
+  },
+  {
+   "text": "five",
+   "start": 62.3,
+   "end": 62.62
+  },
+  {
+   "text": "feet",
+   "start": 62.7,
+   "end": 63.02
+  },
+  {
+   "text": "at",
+   "start": 63.02,
+   "end": 63.1
+  },
+  {
+   "text": "a",
+   "start": 63.1,
+   "end": 63.1
+  },
+  {
+   "text": "time",
+   "start": 63.1,
+   "end": 63.58
+  },
+  {
+   "text": "Twenty-three",
+   "start": 64.3,
+   "end": 65.1
+  },
+  {
+   "text": "days",
+   "start": 65.1,
+   "end": 65.42
+  },
+  {
+   "text": "later",
+   "start": 65.42,
+   "end": 65.82
+  },
+  {
+   "text": "it",
+   "start": 66.06,
+   "end": 66.22
+  },
+  {
+   "text": "had",
+   "start": 66.22,
+   "end": 66.3
+  },
+  {
+   "text": "travelled",
+   "start": 66.3,
+   "end": 66.7
+  },
+  {
+   "text": "twenty-nine",
+   "start": 66.78,
+   "end": 67.58
+  },
+  {
+   "text": "hundred",
+   "start": 67.58,
+   "end": 68.14
+  },
+  {
+   "text": "feet",
+   "start": 68.14,
+   "end": 68.62
+  },
+  {
+   "text": "The",
+   "start": 69.354,
+   "end": 69.447
+  },
+  {
+   "text": "stones",
+   "start": 69.447,
+   "end": 70.006
+  },
+  {
+   "text": "that",
+   "start": 70.099,
+   "end": 70.192
+  },
+  {
+   "text": "once",
+   "start": 70.192,
+   "end": 70.564
+  },
+  {
+   "text": "marked",
+   "start": 70.564,
+   "end": 71.029
+  },
+  {
+   "text": "the",
+   "start": 71.029,
+   "end": 71.122
+  },
+  {
+   "text": "old",
+   "start": 71.215,
+   "end": 71.494
+  },
+  {
+   "text": "site",
+   "start": 71.494,
+   "end": 71.959
+  },
+  {
+   "text": "carved",
+   "start": 72.238,
+   "end": 72.796
+  },
+  {
+   "text": "with",
+   "start": 72.796,
+   "end": 72.889
+  },
+  {
+   "text": "the",
+   "start": 72.889,
+   "end": 72.982
+  },
+  {
+   "text": "keepers'",
+   "start": 72.982,
+   "end": 73.54
+  },
+  {
+   "text": "names",
+   "start": 73.54,
+   "end": 74.099
+  },
+  {
+   "text": "now",
+   "start": 74.471,
+   "end": 74.75
+  },
+  {
+   "text": "sit",
+   "start": 74.75,
+   "end": 75.122
+  },
+  {
+   "text": "in",
+   "start": 75.122,
+   "end": 75.215
+  },
+  {
+   "text": "front",
+   "start": 75.215,
+   "end": 75.587
+  },
+  {
+   "text": "of",
+   "start": 75.587,
+   "end": 75.68
+  },
+  {
+   "text": "the",
+   "start": 75.68,
+   "end": 75.773
+  },
+  {
+   "text": "tower",
+   "start": 75.773,
+   "end": 76.238
+  },
+  {
+   "text": "about",
+   "start": 76.517,
+   "end": 76.889
+  },
+  {
+   "text": "a",
+   "start": 76.889,
+   "end": 76.889
+  },
+  {
+   "text": "third",
+   "start": 76.889,
+   "end": 77.354
+  },
+  {
+   "text": "of",
+   "start": 77.354,
+   "end": 77.447
+  },
+  {
+   "text": "a",
+   "start": 77.447,
+   "end": 77.54
+  },
+  {
+   "text": "mile",
+   "start": 77.54,
+   "end": 78.006
+  },
+  {
+   "text": "from",
+   "start": 78.006,
+   "end": 78.192
+  },
+  {
+   "text": "the",
+   "start": 78.192,
+   "end": 78.285
+  },
+  {
+   "text": "surf",
+   "start": 78.285,
+   "end": 78.75
+  }
+ ],
+ "edits": [
+  [
+   "gap",
+   42.064557823129256,
+   0.75
+  ],
+  [
+   "stretch",
+   10.555,
+   20.345,
+   0.95
+  ],
+  [
+   "stretch",
+   67.985,
+   76.60516666666666,
+   0.86
+  ]
+ ]
+}

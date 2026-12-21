@@ -1,0 +1,55 @@
+1
+00:00:00,300 --> 00:00:02,914
+No ant knows the map. So how do they
+
+2
+00:00:02,914 --> 00:00:05,492
+find the shortest way to food?
+
+3
+00:00:05,542 --> 00:00:09,290
+In 1989, biologists gave Argentine ants
+
+4
+00:00:09,290 --> 00:00:12,862
+two bridges: one short, one long.
+
+5
+00:00:12,912 --> 00:00:15,379
+Each ant picks a bridge at random, and
+
+6
+00:00:15,379 --> 00:00:17,922
+leaves a scent trail as it walks.
+
+7
+00:00:17,972 --> 00:00:20,317
+The short bridge gets its ants back
+
+8
+00:00:20,317 --> 00:00:22,663
+sooner, so its scent builds faster,
+
+9
+00:00:22,663 --> 00:00:25,271
+and more ants follow it.
+
+10
+00:00:25,771 --> 00:00:28,774
+Old scent fades, so the long bridge
+
+11
+00:00:28,774 --> 00:00:32,520
+goes quiet. No ant is in charge.
+
+12
+00:00:33,020 --> 00:00:35,455
+Computer scientists copied the trick
+
+13
+00:00:35,455 --> 00:00:37,891
+to plan delivery routes. It's called
+
+14
+00:00:37,891 --> 00:00:40,464
+ant colony optimization.

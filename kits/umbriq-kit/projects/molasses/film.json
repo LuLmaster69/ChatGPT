@@ -1,0 +1,257 @@
+{
+ "title": "The Tank Nobody Tested",
+ "channel": "Ordinary Time Machine",
+ "layout": "wide",
+ "language": "eng",
+ "locale": "en-US",
+ "fps": 30,
+ "duration": 100,
+ "voice": "voice-edit.flac",
+ "palette": "archive",
+ "delayMs": 400,
+ "images": {},
+ "fonts": {},
+ "credits": "Illustrative 3D reconstruction of the 1919 Boston molasses flood in the North End. Facts from the City of Boston, History.com, NPR, Popular Science and APS News; viscosity finding from Sharp, Kennedy and Rubinstein (2016). Narration in the narrator's default voice. Score and effects synthesized.",
+ "shots": [
+  {
+   "at": 0,
+   "kind": "open",
+   "hits": {
+    "forty": 8.8,
+    "north": 10.24
+   }
+  },
+  {
+   "at": 12.9,
+   "kind": "tank",
+   "hits": {
+    "tall": 15.99,
+    "caribbean": 18.71,
+    "alcohol": 21.67
+   }
+  },
+  {
+   "at": 24.1,
+   "kind": "build",
+   "hits": {
+    "y1915": 26.07,
+    "treasurer": 28.71,
+    "tested": 32.47,
+    "leaked": 34.71,
+    "pails": 37.03,
+    "painted": 39.59
+   }
+  },
+  {
+   "at": 40.9,
+   "kind": "topup",
+   "hits": {
+    "warm": 43.59,
+    "noon": 45.83
+   }
+  },
+  {
+   "at": 46.4,
+   "kind": "burst",
+   "hits": {
+    "split": 47.11,
+    "gallons": 50.78,
+    "mph": 52.94,
+    "shoved": 55.58,
+    "buckled": 58.06
+   }
+  },
+  {
+   "at": 60.1,
+   "kind": "cold",
+   "hits": {
+    "harvard": 62.78,
+    "eighteen": 65.66,
+    "ten": 68.06,
+    "thicker": 69.02,
+    "afternoon": 70.46,
+    "held": 72.14
+   }
+  },
+  {
+   "at": 74.4,
+   "kind": "toll",
+   "hits": {
+    "died": 74.72,
+    "hurt": 76.56
+   }
+  },
+  {
+   "at": 78.5,
+   "kind": "court",
+   "hits": {
+    "anarchists": 79.68,
+    "y1925": 81.04,
+    "blamed": 83.76,
+    "puleo": 86.4,
+    "seal": 90.16
+   }
+  },
+  {
+   "at": 91.9,
+   "kind": "today",
+   "hits": {
+    "fields": 93.7,
+    "plaque": 95.84
+   }
+  },
+  {
+   "at": 97.3,
+   "kind": "end"
+  }
+ ],
+ "audit": [
+  1.0,
+  9.6,
+  11.5,
+  14.0,
+  17.5,
+  22.5,
+  25.0,
+  30.0,
+  35.5,
+  39.9,
+  42.5,
+  46.0,
+  46.9,
+  47.6,
+  49.5,
+  52.0,
+  54.5,
+  56.5,
+  59.0,
+  60.5,
+  64.0,
+  69.5,
+  72.5,
+  75.5,
+  77.8,
+  80.0,
+  84.5,
+  88.0,
+  90.6,
+  92.5,
+  95.0,
+  96.8,
+  98.5
+ ],
+ "score": {
+  "music": 0.45,
+  "effects": 0.8,
+  "voice": 1.08,
+  "semitones": -2,
+  "pulse": false,
+  "fade": 3.0
+ },
+ "cues": [
+  {
+   "type": "wind",
+   "t": 0.0,
+   "duration": 60.0,
+   "gain": 0.5
+  },
+  {
+   "type": "water",
+   "t": 0.0,
+   "duration": 46.4,
+   "gain": 0.55,
+   "pan": -0.3
+  },
+  {
+   "type": "click",
+   "t": 26.07,
+   "gain": 0.45
+  },
+  {
+   "type": "paper",
+   "t": 28.71,
+   "gain": 0.5
+  },
+  {
+   "type": "paper",
+   "t": 32.47,
+   "gain": 0.5
+  },
+  {
+   "type": "paper",
+   "t": 34.71,
+   "gain": 0.5
+  },
+  {
+   "type": "paper",
+   "t": 37.03,
+   "gain": 0.5
+  },
+  {
+   "type": "paper",
+   "t": 39.59,
+   "gain": 0.5
+  },
+  {
+   "type": "rumble",
+   "t": 46.9,
+   "duration": 2.6,
+   "gain": 1.0
+  },
+  {
+   "type": "boom",
+   "t": 47.11,
+   "gain": 0.9
+  },
+  {
+   "type": "water",
+   "t": 47.3,
+   "duration": 12.8,
+   "gain": 0.85,
+   "pan": 0.1
+  },
+  {
+   "type": "rumble",
+   "t": 57.6,
+   "duration": 1.4,
+   "gain": 0.6
+  },
+  {
+   "type": "click",
+   "t": 58.06,
+   "gain": 0.5
+  },
+  {
+   "type": "wind",
+   "t": 60.0,
+   "duration": 40.0,
+   "gain": 0.7
+  },
+  {
+   "type": "ping",
+   "t": 68.06,
+   "gain": 0.35
+  },
+  {
+   "type": "paper",
+   "t": 79.48,
+   "gain": 0.5
+  },
+  {
+   "type": "paper",
+   "t": 81.04,
+   "gain": 0.5
+  },
+  {
+   "type": "click",
+   "t": 90.16,
+   "gain": 0.6
+  },
+  {
+   "type": "bell",
+   "t": 97.5,
+   "freq": 330,
+   "gain": 0.4
+  }
+ ]
+}

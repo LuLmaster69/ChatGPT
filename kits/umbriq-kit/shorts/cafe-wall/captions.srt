@@ -1,0 +1,43 @@
+1
+00:00:00,300 --> 00:00:03,392
+Do these lines look sloped to you?
+
+2
+00:00:03,792 --> 00:00:05,891
+They're perfectly straight and
+
+3
+00:00:05,891 --> 00:00:08,670
+parallel. Watch the tiles line up.
+
+4
+00:00:08,720 --> 00:00:10,986
+It's the café wall illusion,
+
+5
+00:00:10,986 --> 00:00:13,657
+named by Richard Gregory in 1973,
+
+6
+00:00:13,657 --> 00:00:16,000
+after a café in Bristol.
+
+7
+00:00:16,050 --> 00:00:18,549
+The trick is shifted rows of dark and
+
+8
+00:00:18,549 --> 00:00:21,184
+light tiles, with a thin mortar line in
+
+9
+00:00:21,184 --> 00:00:23,205
+a shade between the two.
+
+10
+00:00:23,255 --> 00:00:25,539
+Don't trust me. Pause, and hold a
+
+11
+00:00:25,539 --> 00:00:28,288
+ruler against your screen.
